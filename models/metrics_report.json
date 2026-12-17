@@ -1,0 +1,31 @@
+{
+  "regression": {
+    "Linear Regression": {
+      "MSE": 1.755,
+      "R2_Score": 99.82
+    },
+    "Ridge Regression": {
+      "MSE": 1.745,
+      "R2_Score": 99.82
+    },
+    "Lasso Regression": {
+      "MSE": 2.795,
+      "R2_Score": 99.72
+    },
+    "Deep Neural Network (DNN)": {
+      "MSE": 1.654,
+      "R2_Score": 99.83
+    }
+  },
+  "classification": {
+    "Logistic Regression": {
+      "Accuracy": 87.0
+    },
+    "Decision Tree (Entropy)": {
+      "Accuracy": 60.5
+    },
+    "Support Vector Machine (SVM)": {
+      "Accuracy": 69.5
+    }
+  }
+}

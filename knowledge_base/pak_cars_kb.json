@@ -1,0 +1,38 @@
+[
+  {
+    "id": "kb_1",
+    "topic": "Suzuki Alto 660cc",
+    "keywords": ["alto", "suzuki alto", "660", "fuel average", "budget"],
+    "content": "Suzuki Alto 660cc (2019-2025) Pakistan ki sab se popular budget hatchback hai. Is ki fuel average 18-22 km/l hai aur fair market price model aur variant (VX, VXR, VXL AGS) ke mutabiq 19 se 29 Lakhs PKR ke darmiyan hoti hai."
+  },
+  {
+    "id": "kb_2",
+    "topic": "Toyota Corolla GLi & Altis",
+    "keywords": ["corolla", "gli", "altis", "toyota", "resale"],
+    "content": "Toyota Corolla Pakistan mein strongest resale value rakhti hai. 2015-2020 GLi aur Altis models ki price 30 se 52 Lakhs PKR tak hoti hai. Kharidne se pehle suspension, engine compression aur auction sheet/documents zaroor verify karein."
+  },
+  {
+    "id": "kb_3",
+    "topic": "Honda Civic & City",
+    "keywords": ["honda", "civic", "city", "sedan", "automatic"],
+    "content": "Honda City (1.3L/1.5L) daily family use ke liye behtareen hai (26-45 Lakhs PKR), jabke Honda Civic (1.8L Oriel/RS) sporty drive aur comfort ke liye mashhoor hai (42-75 Lakhs PKR)."
+  },
+  {
+    "id": "kb_4",
+    "topic": "Deal Evaluation Rules",
+    "keywords": ["deal", "good deal", "overpriced", "fair price", "evaluate", "buy"],
+    "content": "AutoValue PK Deal Evaluation Rule: Agar seller ki asking price hamare ML/DNN predicted fair price ke barabar ya us se kam ho (ya sirf 2% tak zyada ho), to usay 'Good Deal' (Class 1) qarar diya jata hai. 2% se zyada maangi gayi qeemat 'Overpriced' (Class 0) hoti hai."
+  },
+  {
+    "id": "kb_5",
+    "topic": "Used Car Inspection Checklist Pakistan",
+    "keywords": ["inspect", "check", "buying tips", "documents", "excise", "accident"],
+    "content": "Pakistan mein used car kharidne se pehle 5 cheezein lazmi check karein: 1) Excise online verification aur original smart card/file, 2) Pillars aur seals (non-accidental check), 3) Odometer tampering (mileage vs pedal/steering wear), 4) Engine blow aur gear shifting, 5) Token tax clearance."
+  },
+  {
+    "id": "kb_6",
+    "topic": "AI Models Used in AutoValue PK",
+    "keywords": ["model", "algorithm", "dnn", "regression", "svm", "kmeans", "how it works"],
+    "content": "AutoValue PK mein sirf course syllabus ke AI models use hue hain: Price Prediction ke liye Multiple Linear Regression, Ridge, Lasso aur Deep Neural Network (DNN); Deal Classification ke liye Logistic Regression, Decision Tree (Entropy/Gini) aur SVM; Market Segmentation ke liye K-Means Clustering; aur Chatbot retrieval ke liye TF-IDF + Greedy Best-First Search."
+  }
+]

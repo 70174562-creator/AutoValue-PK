@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoValue PK | AI Used Car Price & Deal Evaluator</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { margin: 0; background: #0f172a; color: #f8fafc; }
+    header { background: linear-gradient(135deg, #065f46, #047857); padding: 20px 30px; text-align: center; border-bottom: 2px solid #10b981; }
+    header h1 { margin: 0; font-size: 26px; }
+    header p { margin: 5px 0 0; color: #d1fae5; font-size: 14px; }
+    .container { max-width: 1280px; margin: 25px auto; padding: 0 20px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 22px; }
+    .card { background: #1e293b; border-radius: 12px; padding: 20px; border: 1px solid #334155; box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
+    h2 { margin-top: 0; color: #34d399; font-size: 19px; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+    .grid-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    label { font-size: 12px; color: #94a3b8; display: block; margin-bottom: 4px; }
+    select, input { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #fff; font-size: 14px; }
+    button { background: #10b981; color: #064e3b; font-weight: bold; border: none; padding: 12px; border-radius: 8px; cursor: pointer; font-size: 15px; width: 100%; margin-top: 15px; transition: 0.2s; }
+    button:hover { background: #34d399; }
+    .result-box { margin-top: 18px; background: #0f172a; border-radius: 10px; padding: 15px; border-left: 4px solid #10b981; display: none; }
+    .price-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0; }
+    .mini-card { background: #1e293b; padding: 10px; border-radius: 8px; text-align: center; }
+    .mini-card span { display: block; font-size: 11px; color: #94a3b8; }
+    .mini-card strong { font-size: 16px; color: #34d399; }
+    .badge { display: inline-block; padding: 6px 12px; border-radius: 20px; font-weight: bold; font-size: 13px; margin-top: 6px; }
+    .good { background: #065f46; color: #6ee7b7; }
+    .bad { background: #7f1d1d; color: #fca5a5; }
+    /* Chatbot Styling */
+    .chat-box { height: 370px; overflow-y: auto; background: #0f172a; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #334155; }
+    .msg { max-width: 85%; padding: 10px 14px; border-radius: 10px; font-size: 13.5px; line-height: 1.45; white-space: pre-line; }
+    .bot { background: #1e293b; color: #e2e8f0; align-self: flex-start; border-left: 3px solid #10b981; }
+    .user { background: #059669; color: #fff; align-self: flex-end; }
+    .chat-input { display: flex; gap: 8px; margin-top: 10px; }
+    .chat-input input { flex: 1; }
+    .chat-input button { width: auto; margin-top: 0; padding: 10px 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 10px; }
+    th, td { padding: 8px; text-align: left; border-bottom: 1px solid #334155; }
+    th { color: #34d399; }
+    @media (max-width: 900px) { .container { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AutoValue PK — Used Car Price Prediction & Deal Evaluation</h1>
+  <p>Powered by Machine Learning & Deep Neural Networks (Supervised, Unsupervised & RAG AI)</p>
+</header>
+
+<div class="container">
+  <!-- LEFT: ML & DNN Predictor -->
+  <div>
+    <div class="card">
+      <h2>1. Car Details & Asking Price</h2>
+      <div class="grid-form">
+        <div>
+          <label>Car Model</label>
+          <select id="car_model">
+            <option>Suzuki Alto</option>
+            <option>Suzuki Wagon R</option>
+            <option>Suzuki Cultus</option>
+            <option selected>Toyota Corolla GLi</option>
+            <option>Toyota Corolla Altis</option>
+            <option>Honda City</option>
+            <option>Honda Civic</option>
+            <option>Kia Sportage</option>
+            <option>Toyota Fortuner</option>
+          </select>
+        </div>
+        <div>
+          <label>Model Year</label>
+          <input type="number" id="year" value="2020" min="2012" max="2026">
+        </div>
+        <div>
+          <label>Mileage (KM)</label>
+          <input type="number" id="mileage" value="48000" min="0">
+        </div>
+        <div>
+          <label>Engine Capacity (CC)</label>
+          <input type="number" id="engine_cc" value="1300" min="660" max="3000">
+        </div>
+        <div>
+          <label>City</label>
+          <select id="city">
+            <option>Lahore</option>
+            <option>Karachi</option>
+            <option>Islamabad</option>
+            <option>Rawalpindi</option>
+            <option>Faisalabad</option>
+          </select>
+        </div>
+        <div>
+          <label>Transmission</label>
+          <select id="transmission">
+            <option>Manual</option>
+            <option>Automatic</option>
+          </select>
+        </div>
+        <div>
+          <label>Fuel Type</label>
+          <select id="fuel_type">
+            <option>Petrol</option>
+            <option>Hybrid</option>
+          </select>
+        </div>
+        <div>
+          <label>Seller Asking Price (PKR Lakhs)</label>
+          <input type="number" step="0.1" id="asking_price" value="36.5">
+        </div>
+      </div>
+      <button onclick="evaluateCar()">Predict Fair Price & Evaluate Deal</button>
+
+      <div class="result-box" id="resultBox">
+        <h3 style="margin:0 0 8px; color:#34d399;">AI Evaluation Report</h3>
+        <div class="price-grid">
+          <div class="mini-card"><span>DNN (Deep Learning)</span><strong id="dnnPrice">-</strong></div>
+          <div class="mini-card"><span>Linear Regression</span><strong id="linPrice">-</strong></div>
+          <div class="mini-card"><span>Ridge Regression</span><strong id="ridgePrice">-</strong></div>
+          <div class="mini-card"><span>Lasso Regression</span><strong id="lassoPrice">-</strong></div>
+        </div>
+        <p style="margin:8px 0;"><strong>Deal Verdict (SVM + Decision Tree + Logistic):</strong>
+          <span id="dealBadge" class="badge">-</span>
+        </p>
+        <p style="margin:5px 0; font-size:13px; color:#cbd5e1;" id="clfDetails"></p>
+        <p style="margin:5px 0; font-size:13px; color:#fbbf24;"><strong>K-Means Market Cluster:</strong> <span id="segmentText">-</span></p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px;">
+      <h2>2. Syllabus Models Performance (Test Set)</h2>
+      <table>
+        <tr><th>Algorithm</th><th>Category</th><th>Score</th></tr>
+        {% for name, m in metrics.regression.items() %}
+        <tr><td>{{ name }}</td><td>Regression</td><td>R²: {{ m.R2_Score }}% | MSE: {{ m.MSE }}</td></tr>
+        {% endfor %}
+        {% for name, m in metrics.classification.items() %}
+        <tr><td>{{ name }}</td><td>Classification</td><td>Accuracy: {{ m.Accuracy }}%</td></tr>
+        {% endfor %}
+      </table>
+    </div>
+  </div>
+
+  <!-- RIGHT: Linked AI RAG Chatbot -->
+  <div class="card">
+    <h2>3. AutoValue PK — AI RAG Chatbot (Linked)</h2>
+    <p style="font-size:12.5px; color:#94a3b8; margin-top:-5px;">
+      Directly linked with Website Predictor, Pakistani Car Knowledge Base & Dataset.
+    </p>
+    <div class="chat-box" id="chatBox">
+      <div class="msg bot">Assalam-o-Alaikum! Main AutoValue PK RAG Assistant hoon. Left side par kisi bhi car ki price evaluate karein aur mujh se poochein "Meri gari ki deal kaisi hai?", ya kisi bhi Pakistani car ke baare mein sawal karein!</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="chatInput" placeholder="Ask about prices, deals, inspection tips..." onkeypress="if(event.key==='Enter') sendMessage()">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+<div style="margin-top: 25px; background: #1e293b; padding: 18px; border-radius: 12px;">
+    <h3 style="color: #10b981; margin-bottom: 12px;">Price Comparison Chart (PKR Lakhs)</h3>
+    <canvas id="priceChart" height="140"></canvas>
+</div>
+
+<div style="margin-top: 20px; background: #1e293b; padding: 18px; border-radius: 12px;">
+    <h3 style="color: #38bdf8; margin-bottom: 12px;">Model Performance Comparison (%)</h3>
+    <canvas id="metricsChart" height="140"></canvas>
+</div>
+
+<script>
+async function evaluateCar() {
+  const payload = {
+    car_model: document.getElementById("car_model").value,
+    year: document.getElementById("year").value,
+    mileage: document.getElementById("mileage").value,
+    engine_cc: document.getElementById("engine_cc").value,
+    city: document.getElementById("city").value,
+    transmission: document.getElementById("transmission").value,
+    fuel_type: document.getElementById("fuel_type").value,
+    asking_price: document.getElementById("asking_price").value
+  };
+
+  const res = await fetch("/predict", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  });
+  const data = await res.json();
+  updatePriceChart(data);
+
+  document.getElementById("resultBox").style.display = "block";
+  document.getElementById("dnnPrice").innerText = data.dnn_price + " L";
+  document.getElementById("linPrice").innerText = data.linear_price + " L";
+  document.getElementById("ridgePrice").innerText = data.ridge_price + " L";
+  document.getElementById("lassoPrice").innerText = data.lasso_price + " L";
+
+  const badge = document.getElementById("dealBadge");
+  badge.innerText = data.deal_status;
+  badge.className = "badge " + (data.deal_status.includes("Good") ? "good" : "bad");
+
+  document.getElementById("clfDetails").innerText =
+    `Votes → Logistic: ${data.classifiers["Logistic Regression"]} | Decision Tree: ${data.classifiers["Decision Tree"]} | SVM: ${data.classifiers["SVM"]}`;
+  document.getElementById("segmentText").innerText = data.segment;
+
+  // Automatically notify linked RAG Chatbot
+  appendMsg("bot", `🔄 Website Synced: ${data.year} ${data.car_model} evaluated! DNN Fair Price = ${data.dnn_price} Lakhs PKR (${data.deal_status}). Koi sawal hai to poochein!`);
+}
+
+function appendMsg(sender, text) {
+  const box = document.getElementById("chatBox");
+  const div = document.createElement("div");
+  div.className = "msg " + sender;
+  div.innerText = text;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+
+async function sendMessage() {
+  const input = document.getElementById("chatInput");
+  const msg = input.value.trim();
+  if (!msg) return;
+  appendMsg("user", msg);
+  input.value = "";
+
+  const res = await fetch("/chat", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ message: msg })
+  });
+  const data = await res.json();
+  appendMsg("bot", data.reply);
+}
+</script>
+<script>
+let priceChartInstance = null;
+
+// 1. Live Price Comparison Chart (call this inside your /predict fetch response)
+function updatePriceChart(result) {
+    const ctx = document.getElementById('priceChart').getContext('2d');
+    if (priceChartInstance) {
+        priceChartInstance.destroy();
+    }
+    priceChartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: ['Asking Price', 'Linear Reg', 'Ridge Reg', 'Lasso Reg', 'DNN (Deep Learning)'],
+            datasets: [{
+                label: 'Price (PKR Lakhs)',
+                data: [
+                    result.asking_price,
+                    result.linear_price,
+                    result.ridge_price,
+                    result.lasso_price,
+                    result.dnn_price
+                ],
+                backgroundColor: ['#f59e0b', '#38bdf8', '#818cf8', '#a78bfa', '#10b981'],
+                borderRadius: 6
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: { legend: { display: false } },
+            scales: {
+                y: { ticks: { color: '#cbd5e1' }, grid: { color: '#334155' } },
+                x: { ticks: { color: '#cbd5e1' }, grid: { display: false } }
+            }
+        }
+    });
+}
+
+// 2. Model Performance Chart (loads automatically from Flask metrics)
+const metricsData = {{ metrics | tojson }};
+const perfLabels = [];
+const perfScores = [];
+const perfColors = [];
+
+for (const [name, vals] of Object.entries(metricsData.regression)) {
+    perfLabels.push(name);
+    perfScores.push(vals.R2_Score);
+    perfColors.push('#10b981'); // Green for Regression R2
+}
+for (const [name, vals] of Object.entries(metricsData.classification)) {
+    perfLabels.push(name);
+    perfScores.push(vals.Accuracy);
+    perfColors.push('#38bdf8'); // Blue for Classification Accuracy
+}
+
+new Chart(document.getElementById('metricsChart').getContext('2d'), {
+    type: 'bar',
+    data: {
+        labels: perfLabels,
+        datasets: [{
+            label: 'Score / Accuracy (%)',
+            data: perfScores,
+            backgroundColor: perfColors,
+            borderRadius: 6
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: { legend: { display: false } },
+        scales: {
+            y: { beginAtZero: true, max: 100, ticks: { color: '#cbd5e1' }, grid: { color: '#334155' } },
+            x: { ticks: { color: '#cbd5e1' }, grid: { display: false } }
+        }
+    }
+});
+</script>
+
+</body>
+</html>

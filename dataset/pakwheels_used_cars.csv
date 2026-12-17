@@ -1,0 +1,1001 @@
+car_model,year,mileage,engine_cc,city,transmission,fuel_type,fair_price_lakhs,asking_price_lakhs,good_deal
+Honda Civic,2015,199311,1800,Faisalabad,Automatic,Petrol,41.02,41.18,1
+Toyota Corolla Altis,2015,122465,1600,Faisalabad,Automatic,Hybrid,40.66,44.92,0
+Honda City,2013,145693,1300,Lahore,Automatic,Petrol,23.23,22.95,1
+Suzuki Cultus,2023,43412,1000,Islamabad,Manual,Petrol,31.77,33.17,0
+Toyota Corolla Altis,2020,67304,1600,Rawalpindi,Automatic,Petrol,47.58,44.84,1
+Honda Civic,2023,49595,1800,Lahore,Automatic,Petrol,62.52,66.2,0
+Suzuki Wagon R,2025,18523,1000,Faisalabad,Manual,Petrol,33.74,33.29,1
+Toyota Corolla GLi,2025,24174,1300,Rawalpindi,Manual,Petrol,48.19,54.91,0
+Toyota Corolla Altis,2024,28771,1600,Karachi,Automatic,Hybrid,58.48,56.14,1
+Suzuki Alto,2020,113754,660,Lahore,Automatic,Petrol,21.78,20.89,1
+Suzuki Cultus,2012,222521,1000,Karachi,Manual,Petrol,8.5,9.43,0
+Suzuki Wagon R,2012,137462,1000,Faisalabad,Manual,Petrol,8.5,8.84,0
+Honda City,2022,65314,1300,Islamabad,Manual,Petrol,38.59,36.63,1
+Toyota Fortuner,2021,48627,2700,Islamabad,Automatic,Petrol,122.94,129.31,0
+Toyota Corolla GLi,2024,29911,1300,Faisalabad,Manual,Petrol,45.8,42.82,1
+Honda Civic,2022,67927,1800,Karachi,Automatic,Petrol,62.07,59.58,1
+Toyota Corolla Altis,2017,122606,1600,Rawalpindi,Automatic,Hybrid,46.06,51.68,0
+Honda Civic,2025,12296,1800,Lahore,Automatic,Hybrid,71.68,79.74,0
+Honda Civic,2017,127783,1800,Faisalabad,Automatic,Petrol,47.14,43.63,1
+Kia Sportage,2020,78660,2000,Lahore,Automatic,Petrol,71.17,67.37,1
+Honda Civic,2013,202971,1800,Lahore,Automatic,Hybrid,42.67,41.53,1
+Suzuki Alto,2014,187688,660,Rawalpindi,Automatic,Petrol,8.5,9.74,0
+Honda Civic,2015,112222,1800,Lahore,Automatic,Hybrid,51.66,54.3,0
+Suzuki Alto,2020,74833,660,Faisalabad,Manual,Petrol,17.3,17.98,0
+Toyota Corolla GLi,2014,194142,1300,Rawalpindi,Automatic,Petrol,24.02,26.57,0
+Toyota Fortuner,2020,71823,2700,Karachi,Automatic,Petrol,115.62,122.35,0
+Toyota Fortuner,2015,154484,2700,Lahore,Automatic,Petrol,105.77,103.05,1
+Suzuki Cultus,2015,189469,1000,Rawalpindi,Automatic,Petrol,15.9,16.86,0
+Suzuki Cultus,2025,20661,1000,Faisalabad,Automatic,Petrol,38.59,41.17,0
+Toyota Fortuner,2015,177449,2700,Faisalabad,Automatic,Petrol,104.43,102.23,1
+Kia Sportage,2018,129642,2000,Lahore,Automatic,Petrol,69.49,65.85,1
+Honda City,2017,119735,1300,Islamabad,Manual,Petrol,28.99,31.73,0
+Suzuki Alto,2023,51660,660,Faisalabad,Automatic,Petrol,26.54,23.53,1
+Suzuki Alto,2012,254518,660,Faisalabad,Automatic,Petrol,8.5,9.58,0
+Suzuki Cultus,2023,30744,1000,Faisalabad,Manual,Petrol,34.47,39.46,0
+Toyota Corolla GLi,2024,32033,1300,Lahore,Automatic,Petrol,49.83,50.38,1
+Suzuki Wagon R,2020,83022,1000,Karachi,Manual,Petrol,21.63,22.63,0
+Honda City,2018,83240,1300,Karachi,Automatic,Petrol,33.77,32.66,1
+Kia Sportage,2012,151557,2000,Faisalabad,Automatic,Petrol,52.53,54.9,0
+Honda Civic,2020,91274,1800,Rawalpindi,Automatic,Hybrid,58.29,51.73,1
+Suzuki Wagon R,2013,170154,1000,Islamabad,Manual,Petrol,8.5,8.05,1
+Honda City,2017,128627,1300,Rawalpindi,Automatic,Petrol,30.37,34.64,0
+Honda Civic,2015,190387,1800,Islamabad,Automatic,Petrol,40.81,44.67,0
+Suzuki Cultus,2023,57021,1000,Karachi,Manual,Petrol,31.23,28.16,1
+Toyota Fortuner,2023,40122,2700,Karachi,Automatic,Petrol,125.48,134.63,0
+Kia Sportage,2024,27381,2000,Faisalabad,Automatic,Hybrid,82.41,84.86,0
+Honda City,2024,29699,1300,Karachi,Automatic,Petrol,45.44,41.14,1
+Toyota Corolla GLi,2016,140292,1300,Faisalabad,Manual,Petrol,26.17,25.48,1
+Toyota Corolla Altis,2018,79309,1600,Rawalpindi,Automatic,Petrol,43.79,48.66,0
+Toyota Corolla Altis,2024,24771,1600,Karachi,Automatic,Petrol,59.25,61.51,0
+Toyota Corolla GLi,2019,109088,1300,Lahore,Manual,Petrol,34.36,36.04,0
+Suzuki Alto,2012,210153,660,Rawalpindi,Manual,Petrol,8.5,7.64,1
+Suzuki Wagon R,2024,22781,1000,Lahore,Automatic,Petrol,36.36,32.23,1
+Suzuki Wagon R,2014,142707,1000,Karachi,Manual,Petrol,9.25,9.01,1
+Kia Sportage,2015,148540,2000,Lahore,Automatic,Petrol,62.72,64.95,0
+Suzuki Cultus,2015,138972,1000,Faisalabad,Automatic,Petrol,13.99,13.93,1
+Honda Civic,2020,73781,1800,Lahore,Automatic,Petrol,53.37,51.25,1
+Suzuki Cultus,2012,141139,1000,Islamabad,Automatic,Petrol,11.47,11.19,1
+Toyota Corolla GLi,2014,170581,1300,Faisalabad,Manual,Petrol,20.62,21.89,0
+Toyota Corolla GLi,2016,163304,1300,Faisalabad,Manual,Petrol,24.23,24.56,1
+Honda Civic,2025,22275,1800,Faisalabad,Automatic,Petrol,67.06,60.84,1
+Honda Civic,2025,22621,1800,Lahore,Automatic,Hybrid,72.74,77.88,0
+Toyota Corolla Altis,2024,21892,1600,Rawalpindi,Automatic,Petrol,56.76,55.32,1
+Suzuki Cultus,2024,29989,1000,Karachi,Automatic,Petrol,37.24,36.09,1
+Suzuki Cultus,2024,22913,1000,Karachi,Automatic,Petrol,38.02,39.45,0
+Toyota Fortuner,2023,36537,2700,Lahore,Automatic,Petrol,126.95,144.73,0
+Toyota Corolla Altis,2017,162244,1600,Rawalpindi,Automatic,Petrol,39.05,41.0,0
+Suzuki Alto,2016,157053,660,Lahore,Manual,Petrol,10.3,9.85,1
+Kia Sportage,2017,119575,2000,Faisalabad,Automatic,Petrol,64.33,62.75,1
+Suzuki Wagon R,2023,34933,1000,Islamabad,Automatic,Petrol,31.45,27.95,1
+Toyota Fortuner,2012,181591,2700,Faisalabad,Automatic,Petrol,102.37,115.49,0
+Kia Sportage,2025,22918,2000,Lahore,Automatic,Hybrid,85.02,85.84,1
+Suzuki Alto,2022,62546,660,Lahore,Automatic,Petrol,26.62,23.88,1
+Toyota Fortuner,2014,123860,2700,Rawalpindi,Automatic,Hybrid,111.44,128.15,0
+Honda City,2014,176126,1300,Faisalabad,Manual,Petrol,19.86,18.77,1
+Toyota Fortuner,2025,17042,2700,Faisalabad,Automatic,Petrol,131.13,146.49,0
+Kia Sportage,2013,167144,2000,Karachi,Automatic,Petrol,57.18,55.07,1
+Suzuki Alto,2017,168306,660,Islamabad,Manual,Petrol,11.0,11.43,0
+Honda Civic,2016,151500,1800,Islamabad,Automatic,Petrol,47.67,47.0,1
+Suzuki Cultus,2013,163006,1000,Lahore,Automatic,Petrol,10.48,11.8,0
+Honda Civic,2021,86986,1800,Faisalabad,Automatic,Petrol,56.84,53.98,1
+Kia Sportage,2016,184771,2000,Faisalabad,Automatic,Petrol,61.39,63.63,0
+Suzuki Cultus,2020,86084,1000,Islamabad,Automatic,Petrol,26.8,28.62,0
+Toyota Fortuner,2014,204092,2700,Faisalabad,Automatic,Hybrid,107.83,112.42,0
+Suzuki Cultus,2014,203338,1000,Rawalpindi,Automatic,Petrol,12.05,11.28,1
+Suzuki Wagon R,2012,197670,1000,Karachi,Manual,Petrol,8.5,8.58,1
+Honda City,2019,121913,1300,Faisalabad,Manual,Petrol,32.55,35.22,0
+Toyota Corolla GLi,2019,102674,1300,Karachi,Manual,Petrol,32.46,29.11,1
+Kia Sportage,2014,187687,2000,Islamabad,Automatic,Petrol,57.38,58.75,0
+Toyota Fortuner,2018,109069,2700,Lahore,Automatic,Hybrid,117.34,106.09,1
+Toyota Fortuner,2012,176376,2700,Rawalpindi,Automatic,Petrol,100.17,103.95,0
+Honda City,2013,190146,1300,Islamabad,Automatic,Petrol,24.25,23.2,1
+Honda City,2015,165706,1300,Islamabad,Automatic,Petrol,23.61,26.73,0
+Toyota Corolla Altis,2017,101856,1600,Rawalpindi,Automatic,Hybrid,45.11,40.77,1
+Kia Sportage,2018,142080,2000,Faisalabad,Automatic,Hybrid,69.24,79.06,0
+Toyota Corolla GLi,2017,163531,1300,Islamabad,Automatic,Petrol,29.69,33.58,0
+Kia Sportage,2021,65068,2000,Karachi,Automatic,Petrol,73.96,69.93,1
+Suzuki Alto,2021,82378,660,Islamabad,Manual,Petrol,18.03,18.21,1
+Suzuki Cultus,2012,173532,1000,Faisalabad,Manual,Petrol,8.5,9.05,0
+Toyota Corolla GLi,2012,147323,1300,Lahore,Manual,Petrol,20.12,20.28,1
+Honda City,2018,138172,1300,Faisalabad,Automatic,Petrol,30.99,35.08,0
+Toyota Fortuner,2013,141764,2700,Rawalpindi,Automatic,Hybrid,109.34,100.35,1
+Toyota Fortuner,2016,116087,2700,Islamabad,Automatic,Petrol,111.29,113.65,0
+Toyota Corolla GLi,2020,104504,1300,Karachi,Automatic,Petrol,38.68,38.76,1
+Kia Sportage,2025,25901,2000,Lahore,Automatic,Hybrid,85.1,95.56,0
+Honda Civic,2013,185282,1800,Islamabad,Automatic,Petrol,39.83,39.69,1
+Suzuki Cultus,2018,131166,1000,Rawalpindi,Manual,Petrol,19.39,20.94,0
+Toyota Corolla GLi,2024,22850,1300,Faisalabad,Manual,Petrol,46.27,50.44,0
+Suzuki Alto,2025,16452,660,Islamabad,Automatic,Petrol,34.57,31.45,1
+Toyota Corolla GLi,2024,29157,1300,Faisalabad,Automatic,Petrol,46.67,42.96,1
+Toyota Corolla GLi,2023,48934,1300,Islamabad,Manual,Petrol,45.13,47.01,0
+Toyota Corolla GLi,2022,77692,1300,Karachi,Automatic,Petrol,42.6,44.56,0
+Kia Sportage,2025,18697,2000,Rawalpindi,Automatic,Petrol,83.89,82.3,1
+Toyota Fortuner,2017,91631,2700,Islamabad,Automatic,Petrol,114.1,103.9,1
+Toyota Corolla Altis,2021,86780,1600,Lahore,Automatic,Petrol,48.4,50.54,0
+Toyota Fortuner,2016,124674,2700,Lahore,Automatic,Petrol,109.46,106.18,1
+Toyota Corolla GLi,2020,109602,1300,Karachi,Manual,Petrol,36.29,36.37,1
+Suzuki Cultus,2017,98277,1000,Rawalpindi,Automatic,Petrol,20.28,18.03,1
+Suzuki Alto,2012,230099,660,Karachi,Automatic,Petrol,8.5,9.72,0
+Toyota Fortuner,2012,205753,2700,Rawalpindi,Automatic,Petrol,97.72,90.86,1
+Honda Civic,2012,168534,1800,Islamabad,Automatic,Hybrid,42.06,44.11,0
+Kia Sportage,2014,121586,2000,Karachi,Automatic,Petrol,56.5,56.44,1
+Suzuki Wagon R,2025,19962,1000,Rawalpindi,Manual,Petrol,33.22,35.99,0
+Suzuki Cultus,2025,14793,1000,Rawalpindi,Automatic,Petrol,38.32,41.13,0
+Kia Sportage,2012,202471,2000,Islamabad,Automatic,Petrol,51.36,53.09,0
+Suzuki Cultus,2012,205116,1000,Islamabad,Automatic,Petrol,10.53,10.4,1
+Toyota Corolla Altis,2017,99425,1600,Karachi,Automatic,Petrol,39.22,43.97,0
+Toyota Corolla Altis,2015,134659,1600,Islamabad,Automatic,Petrol,39.3,37.43,1
+Toyota Corolla Altis,2016,134930,1600,Islamabad,Automatic,Hybrid,42.32,47.17,0
+Kia Sportage,2022,73426,2000,Lahore,Automatic,Petrol,76.41,77.81,1
+Toyota Fortuner,2019,109331,2700,Lahore,Automatic,Petrol,114.73,109.4,1
+Honda City,2013,185445,1300,Lahore,Automatic,Petrol,21.93,19.7,1
+Toyota Corolla Altis,2020,83485,1600,Faisalabad,Automatic,Petrol,47.49,49.49,0
+Toyota Fortuner,2016,109752,2700,Faisalabad,Automatic,Petrol,111.24,113.48,0
+Suzuki Wagon R,2023,56748,1000,Faisalabad,Automatic,Petrol,31.24,35.21,0
+Honda Civic,2019,103833,1800,Faisalabad,Automatic,Petrol,54.11,51.56,1
+Toyota Corolla GLi,2014,180369,1300,Islamabad,Manual,Petrol,22.74,22.92,1
+Toyota Fortuner,2020,79743,2700,Lahore,Automatic,Hybrid,121.85,126.91,0
+Toyota Fortuner,2018,79719,2700,Rawalpindi,Automatic,Petrol,115.46,112.86,1
+Suzuki Alto,2024,36860,660,Lahore,Manual,Petrol,26.43,23.88,1
+Kia Sportage,2014,190788,2000,Lahore,Automatic,Petrol,58.42,55.35,1
+Toyota Fortuner,2023,37965,2700,Lahore,Automatic,Hybrid,130.52,116.25,1
+Honda Civic,2012,156876,1800,Karachi,Automatic,Petrol,38.64,36.01,1
+Kia Sportage,2013,168846,2000,Karachi,Automatic,Hybrid,58.89,52.7,1
+Suzuki Cultus,2013,179738,1000,Lahore,Automatic,Petrol,10.32,9.42,1
+Suzuki Wagon R,2014,187182,1000,Karachi,Manual,Petrol,8.85,8.75,1
+Honda Civic,2019,103455,1800,Lahore,Automatic,Hybrid,54.3,60.64,0
+Suzuki Wagon R,2018,106804,1000,Islamabad,Manual,Petrol,19.94,18.55,1
+Suzuki Wagon R,2014,118595,1000,Faisalabad,Automatic,Petrol,15.91,17.75,0
+Toyota Fortuner,2021,58316,2700,Rawalpindi,Automatic,Hybrid,124.42,117.51,1
+Suzuki Cultus,2024,27416,1000,Rawalpindi,Automatic,Petrol,34.02,36.18,0
+Toyota Corolla Altis,2024,28466,1600,Islamabad,Automatic,Hybrid,59.65,68.42,0
+Honda Civic,2015,114260,1800,Faisalabad,Automatic,Petrol,45.45,42.83,1
+Suzuki Wagon R,2020,73308,1000,Faisalabad,Manual,Petrol,25.98,27.28,0
+Honda Civic,2012,194213,1800,Lahore,Automatic,Petrol,39.41,42.09,0
+Kia Sportage,2014,201985,2000,Faisalabad,Automatic,Petrol,55.55,57.78,0
+Toyota Corolla Altis,2013,179009,1600,Islamabad,Automatic,Petrol,32.38,34.22,0
+Toyota Corolla Altis,2022,47422,1600,Islamabad,Automatic,Hybrid,57.24,58.03,1
+Honda City,2016,113836,1300,Rawalpindi,Manual,Petrol,26.47,29.77,0
+Suzuki Cultus,2019,111896,1000,Islamabad,Manual,Petrol,23.92,22.77,1
+Honda City,2019,117476,1300,Rawalpindi,Manual,Petrol,31.37,30.43,1
+Toyota Fortuner,2016,156498,2700,Islamabad,Automatic,Hybrid,112.9,104.19,1
+Toyota Fortuner,2014,211500,2700,Islamabad,Automatic,Petrol,105.58,100.28,1
+Suzuki Wagon R,2024,31240,1000,Lahore,Manual,Petrol,32.92,30.0,1
+Suzuki Wagon R,2023,29251,1000,Islamabad,Automatic,Petrol,33.22,36.77,0
+Toyota Corolla Altis,2024,40257,1600,Rawalpindi,Automatic,Petrol,55.5,53.35,1
+Suzuki Alto,2023,37891,660,Lahore,Automatic,Petrol,28.4,31.67,0
+Toyota Corolla GLi,2022,44111,1300,Rawalpindi,Manual,Petrol,40.81,36.64,1
+Suzuki Alto,2017,115474,660,Rawalpindi,Manual,Petrol,13.72,13.18,1
+Suzuki Wagon R,2025,17728,1000,Islamabad,Manual,Petrol,34.91,39.8,0
+Kia Sportage,2023,54190,2000,Faisalabad,Automatic,Petrol,75.77,86.81,0
+Suzuki Alto,2021,89832,660,Karachi,Manual,Petrol,19.43,18.15,1
+Suzuki Alto,2020,98995,660,Rawalpindi,Automatic,Petrol,19.18,17.93,1
+Toyota Corolla Altis,2019,116201,1600,Rawalpindi,Automatic,Petrol,44.42,48.65,0
+Toyota Corolla Altis,2019,124959,1600,Rawalpindi,Automatic,Hybrid,46.69,42.67,1
+Toyota Corolla GLi,2015,162381,1300,Faisalabad,Manual,Petrol,23.86,24.8,0
+Kia Sportage,2022,76603,2000,Faisalabad,Automatic,Petrol,74.48,77.61,0
+Toyota Fortuner,2012,250529,2700,Islamabad,Automatic,Petrol,95.82,87.04,1
+Suzuki Alto,2023,60430,660,Rawalpindi,Automatic,Petrol,28.81,32.67,0
+Suzuki Alto,2013,182455,660,Lahore,Manual,Petrol,8.5,7.66,1
+Honda City,2018,89569,1300,Karachi,Automatic,Petrol,34.47,30.72,1
+Suzuki Alto,2019,110177,660,Islamabad,Automatic,Petrol,19.91,20.72,0
+Toyota Fortuner,2018,117683,2700,Karachi,Automatic,Hybrid,117.56,128.32,0
+Honda Civic,2022,70112,1800,Karachi,Automatic,Hybrid,63.87,64.5,1
+Toyota Fortuner,2023,54931,2700,Rawalpindi,Automatic,Petrol,124.19,142.01,0
+Toyota Corolla GLi,2024,24634,1300,Islamabad,Automatic,Petrol,48.75,50.21,0
+Suzuki Wagon R,2014,142176,1000,Lahore,Manual,Petrol,9.27,9.86,0
+Honda City,2012,239902,1300,Faisalabad,Manual,Petrol,15.48,15.36,1
+Kia Sportage,2015,165700,2000,Rawalpindi,Automatic,Petrol,60.44,62.78,0
+Toyota Corolla Altis,2013,176334,1600,Karachi,Automatic,Hybrid,38.86,36.41,1
+Suzuki Wagon R,2019,124571,1000,Islamabad,Automatic,Petrol,23.33,21.66,1
+Suzuki Wagon R,2018,107386,1000,Rawalpindi,Manual,Petrol,18.55,18.55,1
+Kia Sportage,2018,107185,2000,Lahore,Automatic,Petrol,65.99,71.85,0
+Kia Sportage,2015,199386,2000,Islamabad,Automatic,Hybrid,64.31,64.27,1
+Toyota Fortuner,2012,189523,2700,Islamabad,Automatic,Hybrid,103.98,102.15,1
+Toyota Corolla Altis,2016,142584,1600,Rawalpindi,Automatic,Petrol,36.34,40.46,0
+Honda City,2023,44516,1300,Karachi,Automatic,Petrol,44.0,49.85,0
+Suzuki Alto,2018,94356,660,Faisalabad,Manual,Petrol,13.87,14.11,1
+Toyota Corolla GLi,2016,139560,1300,Islamabad,Automatic,Petrol,29.98,33.41,0
+Kia Sportage,2022,62193,2000,Rawalpindi,Automatic,Petrol,76.07,69.67,1
+Toyota Corolla GLi,2013,146086,1300,Karachi,Manual,Petrol,21.22,21.22,1
+Toyota Corolla Altis,2017,107917,1600,Karachi,Automatic,Petrol,40.14,35.51,1
+Suzuki Wagon R,2012,231992,1000,Lahore,Automatic,Petrol,8.5,9.59,0
+Suzuki Alto,2014,213738,660,Faisalabad,Manual,Petrol,8.5,7.72,1
+Suzuki Wagon R,2013,189353,1000,Lahore,Manual,Petrol,8.5,9.28,0
+Toyota Fortuner,2022,71799,2700,Rawalpindi,Automatic,Petrol,121.88,133.84,0
+Suzuki Wagon R,2024,34748,1000,Islamabad,Manual,Petrol,32.53,28.68,1
+Suzuki Alto,2023,46655,660,Faisalabad,Manual,Petrol,24.13,23.77,1
+Toyota Fortuner,2012,162989,2700,Karachi,Automatic,Petrol,101.54,110.17,0
+Toyota Fortuner,2014,174046,2700,Karachi,Automatic,Petrol,102.95,91.31,1
+Toyota Fortuner,2023,36421,2700,Faisalabad,Automatic,Petrol,122.33,125.8,0
+Suzuki Wagon R,2023,62011,1000,Islamabad,Manual,Petrol,28.99,32.53,0
+Toyota Corolla Altis,2023,62681,1600,Islamabad,Automatic,Petrol,53.88,48.89,1
+Toyota Corolla GLi,2016,120248,1300,Faisalabad,Manual,Petrol,27.86,28.52,0
+Kia Sportage,2021,80252,2000,Karachi,Automatic,Petrol,73.75,68.51,1
+Honda Civic,2019,122620,1800,Karachi,Automatic,Hybrid,54.85,54.56,1
+Honda City,2018,137024,1300,Faisalabad,Automatic,Petrol,32.0,33.29,0
+Toyota Fortuner,2021,59616,2700,Faisalabad,Automatic,Hybrid,127.51,138.72,0
+Suzuki Alto,2021,63203,660,Karachi,Automatic,Petrol,23.33,24.74,0
+Suzuki Wagon R,2014,179416,1000,Karachi,Manual,Petrol,10.02,9.27,1
+Suzuki Cultus,2023,51925,1000,Faisalabad,Manual,Petrol,30.53,28.76,1
+Honda Civic,2022,46450,1800,Faisalabad,Automatic,Petrol,58.95,54.13,1
+Suzuki Cultus,2018,129830,1000,Lahore,Manual,Petrol,20.72,20.12,1
+Honda Civic,2024,28272,1800,Islamabad,Automatic,Petrol,66.56,65.17,1
+Honda City,2020,90130,1300,Lahore,Automatic,Petrol,38.03,42.5,0
+Suzuki Wagon R,2014,168987,1000,Karachi,Manual,Petrol,8.5,7.92,1
+Suzuki Wagon R,2018,104124,1000,Karachi,Manual,Petrol,17.51,18.07,0
+Toyota Corolla GLi,2016,110151,1300,Lahore,Manual,Petrol,28.28,28.98,0
+Toyota Fortuner,2018,131162,2700,Rawalpindi,Automatic,Petrol,111.81,127.8,0
+Honda City,2016,165901,1300,Lahore,Manual,Petrol,25.05,26.59,0
+Toyota Corolla GLi,2017,107715,1300,Lahore,Manual,Petrol,30.83,33.03,0
+Toyota Corolla GLi,2012,158055,1300,Faisalabad,Automatic,Petrol,21.87,24.78,0
+Toyota Fortuner,2012,170795,2700,Karachi,Automatic,Petrol,101.73,103.17,1
+Honda City,2023,55095,1300,Lahore,Automatic,Petrol,44.41,45.55,0
+Suzuki Cultus,2025,25530,1000,Islamabad,Automatic,Petrol,39.7,38.39,1
+Suzuki Cultus,2013,138971,1000,Karachi,Automatic,Petrol,12.01,13.73,0
+Toyota Fortuner,2013,137764,2700,Lahore,Automatic,Petrol,103.7,105.33,1
+Toyota Fortuner,2017,96385,2700,Faisalabad,Automatic,Petrol,112.96,103.53,1
+Toyota Corolla GLi,2024,36858,1300,Rawalpindi,Manual,Petrol,45.38,39.94,1
+Suzuki Wagon R,2023,44279,1000,Islamabad,Manual,Petrol,29.7,32.4,0
+Toyota Fortuner,2013,175387,2700,Faisalabad,Automatic,Petrol,101.64,94.13,1
+Toyota Corolla Altis,2020,103671,1600,Rawalpindi,Automatic,Petrol,44.38,46.64,0
+Kia Sportage,2012,157716,2000,Rawalpindi,Automatic,Petrol,55.32,59.5,0
+Toyota Corolla Altis,2015,140842,1600,Faisalabad,Automatic,Petrol,36.68,37.48,0
+Honda City,2025,17731,1300,Faisalabad,Automatic,Petrol,47.8,47.47,1
+Honda City,2016,167419,1300,Faisalabad,Manual,Petrol,24.07,23.28,1
+Suzuki Wagon R,2024,38950,1000,Faisalabad,Manual,Petrol,31.29,29.78,1
+Toyota Corolla Altis,2015,134296,1600,Rawalpindi,Automatic,Hybrid,39.88,37.72,1
+Suzuki Wagon R,2019,118566,1000,Karachi,Manual,Petrol,20.0,22.69,0
+Suzuki Wagon R,2023,37240,1000,Karachi,Automatic,Petrol,31.32,29.7,1
+Kia Sportage,2016,166036,2000,Islamabad,Automatic,Petrol,62.33,62.43,1
+Suzuki Cultus,2016,163599,1000,Faisalabad,Automatic,Petrol,16.87,15.04,1
+Toyota Fortuner,2018,132363,2700,Islamabad,Automatic,Petrol,112.7,108.2,1
+Toyota Corolla GLi,2014,189182,1300,Islamabad,Automatic,Petrol,26.04,23.61,1
+Honda City,2019,87208,1300,Rawalpindi,Manual,Petrol,33.94,35.59,0
+Suzuki Wagon R,2013,121047,1000,Rawalpindi,Automatic,Petrol,10.36,9.31,1
+Toyota Fortuner,2021,74431,2700,Karachi,Automatic,Petrol,120.21,109.48,1
+Toyota Corolla Altis,2023,32750,1600,Lahore,Automatic,Hybrid,57.87,54.44,1
+Toyota Fortuner,2019,97487,2700,Karachi,Automatic,Petrol,115.62,129.43,0
+Kia Sportage,2016,122072,2000,Lahore,Automatic,Petrol,63.1,64.8,0
+Toyota Corolla Altis,2024,23280,1600,Rawalpindi,Automatic,Petrol,57.83,55.1,1
+Suzuki Wagon R,2013,137970,1000,Rawalpindi,Manual,Petrol,8.5,9.69,0
+Suzuki Cultus,2018,142182,1000,Islamabad,Manual,Petrol,20.11,19.31,1
+Suzuki Cultus,2018,128525,1000,Rawalpindi,Manual,Petrol,22.62,25.26,0
+Toyota Corolla Altis,2019,96805,1600,Lahore,Automatic,Hybrid,49.29,45.96,1
+Suzuki Wagon R,2022,49621,1000,Islamabad,Manual,Petrol,29.0,30.91,0
+Toyota Fortuner,2015,154540,2700,Karachi,Automatic,Petrol,105.75,120.42,0
+Toyota Fortuner,2015,134144,2700,Islamabad,Automatic,Hybrid,112.98,110.66,1
+Toyota Corolla GLi,2015,178272,1300,Islamabad,Automatic,Petrol,24.96,26.65,0
+Toyota Corolla Altis,2021,79772,1600,Rawalpindi,Automatic,Hybrid,51.0,46.16,1
+Honda Civic,2018,111216,1800,Faisalabad,Automatic,Petrol,52.84,55.11,0
+Suzuki Wagon R,2025,20634,1000,Islamabad,Automatic,Petrol,39.44,42.11,0
+Honda City,2016,170598,1300,Faisalabad,Automatic,Petrol,27.36,25.82,1
+Toyota Corolla GLi,2012,203395,1300,Faisalabad,Manual,Petrol,16.39,16.29,1
+Toyota Corolla GLi,2015,179789,1300,Rawalpindi,Manual,Petrol,23.67,27.09,0
+Suzuki Cultus,2024,38001,1000,Faisalabad,Automatic,Petrol,34.32,35.0,1
+Suzuki Cultus,2016,104790,1000,Karachi,Manual,Petrol,15.9,16.06,1
+Toyota Corolla Altis,2021,91511,1600,Karachi,Automatic,Hybrid,50.03,54.57,0
+Toyota Corolla GLi,2017,87324,1300,Rawalpindi,Automatic,Petrol,33.12,35.02,0
+Toyota Corolla GLi,2016,101919,1300,Rawalpindi,Manual,Petrol,27.14,25.69,1
+Kia Sportage,2021,60251,2000,Karachi,Automatic,Hybrid,76.93,85.42,0
+Toyota Corolla GLi,2013,229613,1300,Faisalabad,Automatic,Petrol,19.88,19.19,1
+Honda Civic,2017,155557,1800,Islamabad,Automatic,Hybrid,52.9,47.3,1
+Kia Sportage,2025,18938,2000,Faisalabad,Automatic,Petrol,82.55,87.22,0
+Toyota Corolla Altis,2019,93872,1600,Lahore,Automatic,Hybrid,48.83,51.99,0
+Suzuki Alto,2012,251117,660,Karachi,Automatic,Petrol,8.5,9.14,0
+Toyota Fortuner,2018,128588,2700,Karachi,Automatic,Petrol,111.71,103.3,1
+Suzuki Wagon R,2017,153985,1000,Karachi,Automatic,Petrol,13.8,15.36,0
+Suzuki Cultus,2024,41022,1000,Rawalpindi,Manual,Petrol,32.59,35.6,0
+Honda Civic,2016,111597,1800,Faisalabad,Automatic,Petrol,46.92,43.34,1
+Toyota Fortuner,2019,133247,2700,Lahore,Automatic,Petrol,115.36,129.84,0
+Suzuki Alto,2021,73270,660,Rawalpindi,Manual,Petrol,19.95,21.98,0
+Suzuki Wagon R,2022,67473,1000,Rawalpindi,Automatic,Petrol,29.03,31.48,0
+Toyota Corolla Altis,2016,124111,1600,Karachi,Automatic,Petrol,37.68,40.24,0
+Suzuki Wagon R,2018,117428,1000,Islamabad,Automatic,Petrol,21.22,22.1,0
+Honda Civic,2019,121008,1800,Islamabad,Automatic,Petrol,51.32,56.23,0
+Honda City,2014,211483,1300,Lahore,Manual,Petrol,18.93,20.36,0
+Suzuki Wagon R,2015,200239,1000,Islamabad,Manual,Petrol,10.34,9.46,1
+Toyota Corolla Altis,2020,63887,1600,Rawalpindi,Automatic,Hybrid,52.1,48.48,1
+Toyota Fortuner,2015,191547,2700,Islamabad,Automatic,Hybrid,109.77,125.88,0
+Suzuki Wagon R,2023,40987,1000,Rawalpindi,Automatic,Petrol,32.72,36.09,0
+Suzuki Alto,2016,135260,660,Karachi,Automatic,Petrol,11.16,11.67,0
+Honda Civic,2017,148546,1800,Islamabad,Automatic,Hybrid,51.71,49.9,1
+Kia Sportage,2023,52749,2000,Rawalpindi,Automatic,Petrol,78.01,86.28,0
+Honda Civic,2014,190008,1800,Faisalabad,Automatic,Petrol,41.88,47.46,0
+Suzuki Alto,2018,132919,660,Faisalabad,Manual,Petrol,11.77,11.18,1
+Suzuki Alto,2017,138783,660,Islamabad,Manual,Petrol,10.27,9.67,1
+Toyota Corolla Altis,2019,77778,1600,Islamabad,Automatic,Petrol,44.66,39.81,1
+Kia Sportage,2025,20012,2000,Lahore,Automatic,Petrol,83.43,91.55,0
+Toyota Corolla GLi,2024,43560,1300,Lahore,Manual,Petrol,45.46,47.72,0
+Toyota Fortuner,2023,52302,2700,Faisalabad,Automatic,Petrol,124.4,109.89,1
+Kia Sportage,2015,131587,2000,Lahore,Automatic,Petrol,60.88,65.79,0
+Toyota Corolla GLi,2022,77308,1300,Lahore,Automatic,Petrol,43.68,38.85,1
+Suzuki Cultus,2022,74327,1000,Faisalabad,Manual,Petrol,27.82,26.38,1
+Toyota Corolla Altis,2014,168900,1600,Faisalabad,Automatic,Petrol,32.04,31.14,1
+Toyota Corolla GLi,2024,30056,1300,Rawalpindi,Manual,Petrol,44.62,47.73,0
+Toyota Corolla GLi,2018,110661,1300,Rawalpindi,Manual,Petrol,30.88,35.38,0
+Kia Sportage,2018,104562,2000,Lahore,Automatic,Petrol,65.54,58.38,1
+Honda City,2021,90283,1300,Karachi,Manual,Petrol,34.54,36.2,0
+Suzuki Cultus,2024,33345,1000,Faisalabad,Manual,Petrol,30.52,26.9,1
+Suzuki Alto,2025,22486,660,Lahore,Automatic,Petrol,30.25,28.4,1
+Honda City,2025,17963,1300,Faisalabad,Manual,Petrol,44.24,46.3,0
+Kia Sportage,2016,122252,2000,Lahore,Automatic,Petrol,63.07,63.17,1
+Suzuki Alto,2019,96707,660,Faisalabad,Automatic,Petrol,19.05,20.23,0
+Suzuki Alto,2024,32918,660,Karachi,Manual,Petrol,27.82,29.64,0
+Suzuki Wagon R,2015,146611,1000,Karachi,Manual,Petrol,10.73,9.79,1
+Kia Sportage,2015,189462,2000,Karachi,Automatic,Petrol,57.84,60.99,0
+Suzuki Wagon R,2014,177773,1000,Lahore,Manual,Petrol,11.18,10.3,1
+Suzuki Cultus,2015,164777,1000,Islamabad,Automatic,Petrol,16.51,16.53,1
+Honda Civic,2024,31664,1800,Faisalabad,Automatic,Hybrid,70.47,66.12,1
+Toyota Fortuner,2018,139265,2700,Rawalpindi,Automatic,Petrol,112.27,101.15,1
+Toyota Fortuner,2016,171815,2700,Rawalpindi,Automatic,Hybrid,113.19,124.74,0
+Toyota Fortuner,2018,97099,2700,Rawalpindi,Automatic,Petrol,115.78,107.06,1
+Honda Civic,2015,109361,1800,Lahore,Automatic,Hybrid,53.78,52.26,1
+Suzuki Wagon R,2023,30010,1000,Faisalabad,Automatic,Petrol,30.97,35.52,0
+Suzuki Alto,2015,123548,660,Islamabad,Manual,Petrol,8.5,9.69,0
+Toyota Corolla GLi,2021,52212,1300,Islamabad,Automatic,Petrol,39.94,36.73,1
+Toyota Corolla Altis,2025,13339,1600,Faisalabad,Automatic,Petrol,57.55,56.47,1
+Suzuki Cultus,2018,105762,1000,Rawalpindi,Manual,Petrol,20.17,19.85,1
+Honda City,2015,199382,1300,Faisalabad,Automatic,Petrol,24.66,22.82,1
+Toyota Corolla Altis,2022,68626,1600,Faisalabad,Automatic,Petrol,51.1,48.7,1
+Honda Civic,2015,136007,1800,Faisalabad,Automatic,Petrol,43.77,45.92,0
+Toyota Corolla GLi,2014,196667,1300,Rawalpindi,Automatic,Petrol,24.74,25.92,0
+Toyota Corolla Altis,2018,102756,1600,Faisalabad,Automatic,Petrol,45.25,46.45,0
+Suzuki Cultus,2022,78198,1000,Faisalabad,Manual,Petrol,28.03,30.68,0
+Toyota Corolla GLi,2020,103244,1300,Islamabad,Automatic,Petrol,38.62,44.21,0
+Toyota Corolla GLi,2017,137616,1300,Rawalpindi,Automatic,Petrol,34.09,34.06,1
+Toyota Fortuner,2014,177414,2700,Islamabad,Automatic,Petrol,106.04,117.01,0
+Toyota Corolla GLi,2018,144954,1300,Lahore,Automatic,Petrol,32.99,36.58,0
+Kia Sportage,2014,148127,2000,Islamabad,Automatic,Petrol,60.28,68.86,0
+Honda Civic,2013,177210,1800,Islamabad,Automatic,Hybrid,46.79,49.32,0
+Suzuki Wagon R,2020,70748,1000,Lahore,Automatic,Petrol,26.98,23.81,1
+Suzuki Cultus,2013,201396,1000,Islamabad,Manual,Petrol,10.2,9.17,1
+Kia Sportage,2019,119737,2000,Lahore,Automatic,Hybrid,71.18,78.9,0
+Suzuki Wagon R,2019,94040,1000,Rawalpindi,Automatic,Petrol,25.54,26.45,0
+Suzuki Wagon R,2024,41434,1000,Karachi,Automatic,Petrol,34.79,31.68,1
+Suzuki Wagon R,2021,64255,1000,Karachi,Automatic,Petrol,28.83,27.01,1
+Suzuki Wagon R,2018,103132,1000,Islamabad,Automatic,Petrol,23.17,22.4,1
+Toyota Corolla Altis,2018,95063,1600,Faisalabad,Automatic,Petrol,42.69,46.32,0
+Suzuki Alto,2018,114787,660,Karachi,Automatic,Petrol,14.82,16.33,0
+Honda City,2015,169626,1300,Rawalpindi,Manual,Petrol,22.95,23.42,0
+Honda Civic,2019,87144,1800,Karachi,Automatic,Petrol,54.89,57.63,0
+Toyota Fortuner,2023,43952,2700,Lahore,Automatic,Petrol,125.37,138.74,0
+Toyota Fortuner,2017,107943,2700,Faisalabad,Automatic,Hybrid,116.11,128.09,0
+Suzuki Cultus,2020,105029,1000,Rawalpindi,Automatic,Petrol,24.17,27.38,0
+Suzuki Cultus,2016,110104,1000,Karachi,Manual,Petrol,15.12,14.89,1
+Toyota Fortuner,2019,112896,2700,Faisalabad,Automatic,Hybrid,119.58,129.8,0
+Suzuki Alto,2015,175383,660,Faisalabad,Automatic,Petrol,9.04,9.86,0
+Toyota Corolla Altis,2021,56337,1600,Rawalpindi,Automatic,Hybrid,52.73,55.43,0
+Suzuki Cultus,2023,33651,1000,Lahore,Manual,Petrol,32.55,32.3,1
+Toyota Corolla GLi,2013,147227,1300,Islamabad,Automatic,Petrol,23.82,25.32,0
+Suzuki Wagon R,2020,69806,1000,Rawalpindi,Automatic,Petrol,26.09,28.15,0
+Honda City,2023,29948,1300,Lahore,Automatic,Petrol,46.45,50.68,0
+Toyota Corolla Altis,2023,34444,1600,Karachi,Automatic,Petrol,54.92,50.17,1
+Suzuki Cultus,2020,97415,1000,Lahore,Automatic,Petrol,27.4,27.55,1
+Toyota Corolla GLi,2021,73279,1300,Rawalpindi,Automatic,Petrol,40.35,43.93,0
+Kia Sportage,2023,58218,2000,Faisalabad,Automatic,Petrol,75.63,70.27,1
+Honda Civic,2016,127960,1800,Karachi,Automatic,Petrol,44.8,47.19,0
+Toyota Corolla Altis,2015,161684,1600,Islamabad,Automatic,Petrol,36.45,39.76,0
+Kia Sportage,2024,34999,2000,Islamabad,Automatic,Hybrid,85.17,96.51,0
+Suzuki Wagon R,2023,46024,1000,Rawalpindi,Automatic,Petrol,32.07,30.29,1
+Kia Sportage,2015,160586,2000,Lahore,Automatic,Petrol,60.31,64.89,0
+Honda Civic,2021,93791,1800,Islamabad,Automatic,Petrol,58.02,57.14,1
+Suzuki Alto,2012,246586,660,Rawalpindi,Manual,Petrol,8.5,9.52,0
+Toyota Fortuner,2025,18322,2700,Rawalpindi,Automatic,Petrol,129.34,124.36,1
+Suzuki Wagon R,2024,43640,1000,Karachi,Automatic,Petrol,33.12,34.03,0
+Suzuki Cultus,2025,18267,1000,Islamabad,Automatic,Petrol,39.8,37.62,1
+Honda City,2020,68376,1300,Islamabad,Automatic,Petrol,38.95,39.77,0
+Toyota Corolla Altis,2020,110748,1600,Karachi,Automatic,Hybrid,50.88,57.25,0
+Suzuki Wagon R,2012,256413,1000,Karachi,Automatic,Petrol,8.5,9.22,0
+Kia Sportage,2025,23440,2000,Islamabad,Automatic,Petrol,83.36,90.72,0
+Honda City,2023,34543,1300,Rawalpindi,Manual,Petrol,40.35,39.62,1
+Toyota Corolla Altis,2019,119875,1600,Karachi,Automatic,Petrol,43.38,41.05,1
+Suzuki Cultus,2023,48672,1000,Lahore,Automatic,Petrol,35.51,35.06,1
+Suzuki Wagon R,2014,171216,1000,Faisalabad,Manual,Petrol,8.5,9.21,0
+Suzuki Cultus,2014,215374,1000,Karachi,Automatic,Petrol,9.84,10.31,0
+Toyota Corolla GLi,2024,32315,1300,Karachi,Automatic,Petrol,46.2,52.59,0
+Honda City,2013,200287,1300,Rawalpindi,Manual,Petrol,18.89,20.29,0
+Kia Sportage,2014,156302,2000,Rawalpindi,Automatic,Petrol,59.53,65.62,0
+Toyota Corolla GLi,2013,146263,1300,Lahore,Automatic,Petrol,23.54,22.82,1
+Honda Civic,2025,16433,1800,Rawalpindi,Automatic,Petrol,66.39,60.13,1
+Kia Sportage,2024,35688,2000,Karachi,Automatic,Hybrid,85.29,86.93,1
+Suzuki Alto,2018,83040,660,Faisalabad,Manual,Petrol,16.24,16.62,0
+Toyota Fortuner,2023,43487,2700,Lahore,Automatic,Hybrid,127.13,119.64,1
+Honda City,2016,123988,1300,Islamabad,Automatic,Petrol,30.18,32.6,0
+Toyota Corolla Altis,2024,35104,1600,Faisalabad,Automatic,Hybrid,58.69,64.59,0
+Toyota Fortuner,2025,20246,2700,Rawalpindi,Automatic,Hybrid,132.67,137.91,0
+Suzuki Alto,2022,55193,660,Islamabad,Automatic,Petrol,28.28,30.85,0
+Toyota Fortuner,2012,249811,2700,Rawalpindi,Automatic,Hybrid,100.85,104.0,0
+Suzuki Alto,2012,218879,660,Rawalpindi,Manual,Petrol,8.5,9.62,0
+Kia Sportage,2013,206836,2000,Islamabad,Automatic,Hybrid,58.56,52.02,1
+Toyota Fortuner,2024,25916,2700,Rawalpindi,Automatic,Hybrid,132.52,147.26,0
+Suzuki Alto,2023,48348,660,Lahore,Manual,Petrol,24.8,27.09,0
+Toyota Corolla GLi,2013,128113,1300,Rawalpindi,Manual,Petrol,21.05,18.59,1
+Suzuki Alto,2025,24460,660,Islamabad,Manual,Petrol,30.78,35.12,0
+Suzuki Cultus,2016,142857,1000,Faisalabad,Automatic,Petrol,19.48,21.35,0
+Suzuki Cultus,2014,156813,1000,Islamabad,Automatic,Petrol,15.31,16.06,0
+Suzuki Wagon R,2019,119841,1000,Faisalabad,Automatic,Petrol,23.32,22.1,1
+Kia Sportage,2018,122116,2000,Islamabad,Automatic,Petrol,66.23,61.62,1
+Toyota Corolla Altis,2022,44030,1600,Lahore,Automatic,Hybrid,56.36,56.15,1
+Toyota Corolla Altis,2017,105121,1600,Karachi,Automatic,Petrol,39.68,35.52,1
+Honda Civic,2015,200987,1800,Islamabad,Automatic,Hybrid,48.35,50.4,0
+Toyota Corolla GLi,2024,27615,1300,Lahore,Manual,Petrol,45.6,52.16,0
+Suzuki Wagon R,2017,128358,1000,Karachi,Automatic,Petrol,17.89,18.56,0
+Suzuki Alto,2022,62871,660,Islamabad,Automatic,Petrol,28.35,29.78,0
+Kia Sportage,2021,85385,2000,Islamabad,Automatic,Petrol,73.85,68.42,1
+Honda City,2015,131626,1300,Rawalpindi,Manual,Petrol,25.79,24.56,1
+Suzuki Wagon R,2017,161908,1000,Islamabad,Automatic,Petrol,19.33,19.36,1
+Honda City,2020,88568,1300,Rawalpindi,Automatic,Petrol,36.74,38.16,0
+Suzuki Wagon R,2025,24596,1000,Lahore,Manual,Petrol,34.87,34.32,1
+Honda Civic,2012,195372,1800,Lahore,Automatic,Petrol,38.57,41.64,0
+Honda City,2017,90622,1300,Islamabad,Automatic,Petrol,34.08,33.0,1
+Toyota Corolla GLi,2022,43710,1300,Islamabad,Manual,Petrol,41.79,44.34,0
+Suzuki Wagon R,2015,128758,1000,Faisalabad,Manual,Petrol,10.26,9.17,1
+Toyota Corolla GLi,2012,158179,1300,Islamabad,Automatic,Petrol,21.67,21.55,1
+Suzuki Alto,2022,60041,660,Karachi,Automatic,Petrol,26.44,29.01,0
+Suzuki Cultus,2015,194331,1000,Lahore,Manual,Petrol,12.78,11.48,1
+Suzuki Alto,2020,73921,660,Lahore,Manual,Petrol,21.87,20.83,1
+Suzuki Alto,2017,153518,660,Islamabad,Manual,Petrol,12.83,13.5,0
+Honda City,2021,74212,1300,Faisalabad,Manual,Petrol,36.52,32.77,1
+Suzuki Wagon R,2017,152944,1000,Faisalabad,Automatic,Petrol,15.35,15.45,1
+Kia Sportage,2015,128088,2000,Islamabad,Automatic,Petrol,63.37,66.98,0
+Suzuki Alto,2017,100021,660,Faisalabad,Manual,Petrol,13.73,15.15,0
+Suzuki Cultus,2014,196226,1000,Rawalpindi,Automatic,Petrol,13.58,13.58,1
+Honda Civic,2020,78198,1800,Lahore,Automatic,Hybrid,60.9,66.52,0
+Suzuki Alto,2021,65241,660,Faisalabad,Manual,Petrol,20.44,20.15,1
+Suzuki Cultus,2024,28717,1000,Lahore,Automatic,Petrol,37.44,36.43,1
+Suzuki Cultus,2025,16725,1000,Lahore,Manual,Petrol,37.08,37.23,1
+Honda Civic,2024,33641,1800,Faisalabad,Automatic,Petrol,64.26,59.35,1
+Suzuki Alto,2025,17253,660,Islamabad,Automatic,Petrol,35.39,32.3,1
+Suzuki Cultus,2015,118901,1000,Islamabad,Automatic,Petrol,18.96,18.81,1
+Suzuki Alto,2014,188647,660,Karachi,Manual,Petrol,8.5,7.95,1
+Suzuki Wagon R,2014,169962,1000,Karachi,Manual,Petrol,8.5,8.87,0
+Honda Civic,2019,112988,1800,Faisalabad,Automatic,Hybrid,56.45,60.02,0
+Suzuki Alto,2018,104963,660,Lahore,Manual,Petrol,15.07,15.54,0
+Toyota Corolla Altis,2022,65683,1600,Rawalpindi,Automatic,Petrol,50.48,54.68,0
+Toyota Fortuner,2017,157082,2700,Lahore,Automatic,Petrol,112.6,111.39,1
+Suzuki Cultus,2022,44362,1000,Lahore,Automatic,Petrol,33.0,29.18,1
+Suzuki Wagon R,2019,122036,1000,Lahore,Automatic,Petrol,22.1,21.69,1
+Honda City,2015,199355,1300,Karachi,Manual,Petrol,21.88,21.89,1
+Suzuki Cultus,2017,146694,1000,Rawalpindi,Automatic,Petrol,19.41,21.95,0
+Suzuki Wagon R,2025,18250,1000,Rawalpindi,Automatic,Petrol,35.99,39.18,0
+Toyota Fortuner,2015,176133,2700,Karachi,Automatic,Hybrid,110.84,113.04,1
+Suzuki Alto,2014,189356,660,Rawalpindi,Manual,Petrol,8.5,8.37,1
+Toyota Fortuner,2023,39540,2700,Islamabad,Automatic,Petrol,126.55,129.87,0
+Honda City,2019,107019,1300,Faisalabad,Manual,Petrol,32.55,36.22,0
+Suzuki Alto,2021,83866,660,Islamabad,Automatic,Petrol,24.44,24.35,1
+Honda City,2020,71984,1300,Islamabad,Automatic,Petrol,38.31,36.04,1
+Toyota Corolla Altis,2021,59452,1600,Rawalpindi,Automatic,Hybrid,53.63,61.43,0
+Kia Sportage,2015,183075,2000,Rawalpindi,Automatic,Petrol,60.26,56.56,1
+Toyota Corolla Altis,2017,89227,1600,Islamabad,Automatic,Hybrid,47.55,51.91,0
+Toyota Fortuner,2019,84759,2700,Faisalabad,Automatic,Hybrid,120.76,133.82,0
+Suzuki Alto,2017,144922,660,Islamabad,Automatic,Petrol,15.15,13.36,1
+Suzuki Cultus,2024,27575,1000,Rawalpindi,Manual,Petrol,35.09,34.29,1
+Suzuki Cultus,2017,134504,1000,Islamabad,Automatic,Petrol,22.39,19.94,1
+Suzuki Cultus,2014,176525,1000,Faisalabad,Manual,Petrol,11.38,12.34,0
+Suzuki Wagon R,2021,60061,1000,Rawalpindi,Automatic,Petrol,28.64,32.39,0
+Honda Civic,2023,43585,1800,Faisalabad,Automatic,Hybrid,66.17,75.76,0
+Toyota Corolla GLi,2017,150696,1300,Lahore,Automatic,Petrol,31.15,33.09,0
+Honda Civic,2017,115938,1800,Lahore,Automatic,Petrol,48.66,55.62,0
+Honda City,2021,77942,1300,Rawalpindi,Manual,Petrol,37.35,37.46,1
+Suzuki Alto,2024,39582,660,Rawalpindi,Automatic,Petrol,28.86,31.47,0
+Honda Civic,2022,67062,1800,Rawalpindi,Automatic,Hybrid,62.18,61.47,1
+Suzuki Wagon R,2016,169916,1000,Karachi,Manual,Petrol,16.13,16.78,0
+Kia Sportage,2022,46046,2000,Faisalabad,Automatic,Petrol,76.32,85.32,0
+Honda Civic,2024,41618,1800,Islamabad,Automatic,Hybrid,67.73,64.84,1
+Toyota Fortuner,2014,131916,2700,Lahore,Automatic,Petrol,106.44,118.02,0
+Toyota Corolla GLi,2023,35559,1300,Rawalpindi,Manual,Petrol,43.3,45.93,0
+Suzuki Cultus,2025,19535,1000,Rawalpindi,Automatic,Petrol,38.2,36.39,1
+Toyota Corolla GLi,2016,146661,1300,Lahore,Automatic,Petrol,27.71,25.24,1
+Kia Sportage,2018,138778,2000,Faisalabad,Automatic,Petrol,65.18,63.61,1
+Toyota Corolla GLi,2016,111767,1300,Karachi,Manual,Petrol,26.79,25.76,1
+Toyota Corolla Altis,2017,148424,1600,Islamabad,Automatic,Petrol,40.44,40.41,1
+Toyota Fortuner,2018,83429,2700,Karachi,Automatic,Petrol,114.46,123.13,0
+Suzuki Wagon R,2014,224191,1000,Karachi,Manual,Petrol,8.77,9.94,0
+Toyota Corolla Altis,2013,173537,1600,Rawalpindi,Automatic,Petrol,31.86,35.25,0
+Honda Civic,2020,108613,1800,Rawalpindi,Automatic,Petrol,55.41,62.07,0
+Suzuki Alto,2016,138794,660,Rawalpindi,Automatic,Petrol,12.08,12.43,0
+Toyota Fortuner,2024,34172,2700,Rawalpindi,Automatic,Petrol,127.07,125.77,1
+Honda City,2024,31673,1300,Lahore,Automatic,Petrol,48.4,47.49,1
+Suzuki Cultus,2021,63230,1000,Rawalpindi,Manual,Petrol,27.81,27.01,1
+Toyota Corolla GLi,2020,61182,1300,Karachi,Automatic,Petrol,40.91,38.76,1
+Honda City,2015,103049,1300,Karachi,Manual,Petrol,26.62,24.52,1
+Suzuki Alto,2012,174382,660,Karachi,Manual,Petrol,8.5,7.57,1
+Kia Sportage,2019,123378,2000,Islamabad,Automatic,Petrol,69.82,75.78,0
+Suzuki Alto,2025,25747,660,Karachi,Manual,Petrol,31.52,33.76,0
+Suzuki Wagon R,2024,32786,1000,Lahore,Automatic,Petrol,35.79,36.02,1
+Toyota Corolla Altis,2018,125164,1600,Lahore,Automatic,Hybrid,45.57,51.52,0
+Suzuki Alto,2023,32465,660,Lahore,Automatic,Petrol,29.46,28.16,1
+Suzuki Alto,2022,73702,660,Lahore,Manual,Petrol,22.35,21.1,1
+Toyota Corolla Altis,2016,170640,1600,Karachi,Automatic,Petrol,36.41,32.9,1
+Suzuki Alto,2014,161205,660,Lahore,Manual,Petrol,8.5,9.69,0
+Kia Sportage,2014,186270,2000,Islamabad,Automatic,Petrol,58.63,61.09,0
+Toyota Corolla GLi,2015,141010,1300,Islamabad,Automatic,Petrol,26.17,29.84,0
+Toyota Corolla GLi,2021,81398,1300,Rawalpindi,Manual,Petrol,39.22,37.46,1
+Kia Sportage,2019,96888,2000,Karachi,Automatic,Petrol,68.54,75.76,0
+Kia Sportage,2019,91473,2000,Rawalpindi,Automatic,Petrol,70.06,66.82,1
+Honda Civic,2025,21717,1800,Karachi,Automatic,Petrol,65.16,57.43,1
+Honda City,2021,94716,1300,Faisalabad,Manual,Petrol,34.95,34.55,1
+Suzuki Wagon R,2015,182287,1000,Lahore,Automatic,Petrol,15.62,14.55,1
+Suzuki Cultus,2021,78722,1000,Rawalpindi,Automatic,Petrol,29.08,26.51,1
+Toyota Corolla GLi,2025,18362,1300,Islamabad,Automatic,Petrol,48.69,45.71,1
+Honda Civic,2015,161619,1800,Islamabad,Automatic,Petrol,45.12,44.57,1
+Toyota Fortuner,2015,107716,2700,Islamabad,Automatic,Hybrid,113.48,103.06,1
+Toyota Corolla Altis,2018,103568,1600,Faisalabad,Automatic,Petrol,43.26,47.22,0
+Kia Sportage,2023,50555,2000,Rawalpindi,Automatic,Petrol,77.46,86.43,0
+Kia Sportage,2024,32355,2000,Karachi,Automatic,Hybrid,83.48,76.07,1
+Toyota Fortuner,2023,50605,2700,Faisalabad,Automatic,Petrol,124.22,117.79,1
+Honda City,2021,87176,1300,Islamabad,Manual,Petrol,36.56,32.68,1
+Honda City,2021,53186,1300,Lahore,Automatic,Petrol,41.34,41.76,1
+Honda City,2014,132964,1300,Faisalabad,Manual,Petrol,21.65,21.74,1
+Toyota Corolla Altis,2019,130734,1600,Lahore,Automatic,Petrol,45.91,52.02,0
+Toyota Corolla GLi,2017,101347,1300,Rawalpindi,Manual,Petrol,28.79,29.32,1
+Suzuki Cultus,2012,210616,1000,Rawalpindi,Manual,Petrol,8.5,8.41,1
+Kia Sportage,2019,103618,2000,Lahore,Automatic,Petrol,69.72,71.48,0
+Toyota Corolla Altis,2025,20014,1600,Rawalpindi,Automatic,Hybrid,64.37,59.36,1
+Suzuki Wagon R,2014,138876,1000,Islamabad,Manual,Petrol,11.01,11.56,0
+Suzuki Cultus,2025,25620,1000,Karachi,Manual,Petrol,36.53,39.85,0
+Honda Civic,2023,47534,1800,Faisalabad,Automatic,Petrol,61.36,66.72,0
+Honda City,2021,85436,1300,Karachi,Automatic,Petrol,38.59,36.82,1
+Toyota Corolla GLi,2017,112304,1300,Islamabad,Automatic,Petrol,32.46,34.95,0
+Toyota Corolla Altis,2017,156155,1600,Lahore,Automatic,Petrol,40.54,44.25,0
+Suzuki Cultus,2020,96380,1000,Lahore,Automatic,Petrol,28.06,26.38,1
+Toyota Corolla GLi,2018,106008,1300,Karachi,Manual,Petrol,29.91,30.89,0
+Toyota Fortuner,2021,93190,2700,Lahore,Automatic,Petrol,119.89,107.99,1
+Toyota Corolla Altis,2016,180134,1600,Karachi,Automatic,Hybrid,39.45,39.19,1
+Honda City,2022,46850,1300,Islamabad,Automatic,Petrol,43.38,49.26,0
+Toyota Fortuner,2023,44900,2700,Karachi,Automatic,Petrol,125.73,124.14,1
+Honda Civic,2017,131002,1800,Islamabad,Automatic,Hybrid,53.48,52.47,1
+Kia Sportage,2023,41294,2000,Islamabad,Automatic,Hybrid,82.53,77.62,1
+Kia Sportage,2015,186869,2000,Karachi,Automatic,Petrol,56.18,62.65,0
+Honda Civic,2025,22896,1800,Rawalpindi,Automatic,Petrol,65.57,65.53,1
+Suzuki Cultus,2015,174241,1000,Islamabad,Manual,Petrol,14.9,16.17,0
+Toyota Corolla GLi,2024,26619,1300,Rawalpindi,Automatic,Petrol,47.74,47.28,1
+Suzuki Wagon R,2016,165506,1000,Islamabad,Manual,Petrol,12.66,14.48,0
+Toyota Corolla GLi,2017,110253,1300,Lahore,Manual,Petrol,31.04,28.25,1
+Honda City,2017,156290,1300,Lahore,Automatic,Petrol,31.2,30.8,1
+Toyota Corolla GLi,2018,129880,1300,Karachi,Automatic,Petrol,33.58,32.0,1
+Suzuki Wagon R,2024,41579,1000,Rawalpindi,Manual,Petrol,30.79,33.43,0
+Toyota Corolla Altis,2024,30769,1600,Karachi,Automatic,Petrol,54.98,55.01,1
+Suzuki Wagon R,2023,51947,1000,Faisalabad,Manual,Petrol,30.3,31.21,0
+Toyota Corolla GLi,2018,82663,1300,Rawalpindi,Manual,Petrol,32.76,32.99,1
+Suzuki Alto,2023,55938,660,Karachi,Automatic,Petrol,28.62,27.69,1
+Suzuki Alto,2017,132932,660,Rawalpindi,Automatic,Petrol,14.59,13.4,1
+Kia Sportage,2012,207175,2000,Karachi,Automatic,Petrol,51.05,46.61,1
+Suzuki Wagon R,2022,46676,1000,Lahore,Automatic,Petrol,31.6,31.32,1
+Toyota Fortuner,2023,37464,2700,Lahore,Automatic,Petrol,126.08,125.47,1
+Toyota Corolla GLi,2019,96442,1300,Lahore,Automatic,Petrol,36.4,35.94,1
+Toyota Corolla Altis,2023,32758,1600,Faisalabad,Automatic,Petrol,54.59,53.06,1
+Honda City,2019,124839,1300,Faisalabad,Automatic,Petrol,32.97,34.4,0
+Suzuki Alto,2024,38930,660,Islamabad,Manual,Petrol,29.02,30.5,0
+Honda Civic,2025,23707,1800,Faisalabad,Automatic,Petrol,64.91,59.48,1
+Suzuki Alto,2020,84527,660,Karachi,Manual,Petrol,18.38,19.79,0
+Suzuki Alto,2016,164068,660,Rawalpindi,Manual,Petrol,8.5,7.82,1
+Honda Civic,2019,128238,1800,Islamabad,Automatic,Hybrid,58.21,57.26,1
+Suzuki Wagon R,2024,39577,1000,Lahore,Automatic,Petrol,34.99,31.69,1
+Toyota Corolla GLi,2023,38363,1300,Islamabad,Manual,Petrol,43.35,41.89,1
+Toyota Corolla Altis,2012,185233,1600,Faisalabad,Automatic,Petrol,30.39,29.74,1
+Suzuki Cultus,2016,150435,1000,Rawalpindi,Manual,Petrol,16.07,15.99,1
+Suzuki Cultus,2017,97854,1000,Faisalabad,Manual,Petrol,18.03,15.99,1
+Honda City,2023,45123,1300,Islamabad,Automatic,Petrol,44.66,46.36,0
+Toyota Fortuner,2015,167337,2700,Islamabad,Automatic,Petrol,105.86,108.72,0
+Honda City,2013,179230,1300,Rawalpindi,Automatic,Petrol,20.07,22.96,0
+Kia Sportage,2022,43850,2000,Islamabad,Automatic,Hybrid,81.48,93.63,0
+Honda City,2025,14687,1300,Faisalabad,Automatic,Petrol,48.97,55.99,0
+Honda City,2017,114438,1300,Lahore,Manual,Petrol,29.21,29.29,1
+Honda City,2020,77529,1300,Karachi,Automatic,Petrol,35.19,38.72,0
+Suzuki Cultus,2012,193128,1000,Islamabad,Automatic,Petrol,10.87,11.03,1
+Suzuki Cultus,2025,16356,1000,Faisalabad,Manual,Petrol,36.4,32.03,1
+Toyota Corolla Altis,2017,140866,1600,Karachi,Automatic,Hybrid,43.73,40.08,1
+Suzuki Alto,2020,66211,660,Faisalabad,Automatic,Petrol,19.76,18.07,1
+Toyota Corolla Altis,2023,33034,1600,Islamabad,Automatic,Petrol,53.91,50.57,1
+Honda Civic,2025,17658,1800,Faisalabad,Automatic,Petrol,66.81,71.03,0
+Toyota Fortuner,2013,139570,2700,Islamabad,Automatic,Petrol,102.18,101.86,1
+Toyota Corolla GLi,2016,102654,1300,Karachi,Automatic,Petrol,31.75,28.63,1
+Suzuki Wagon R,2023,53418,1000,Faisalabad,Manual,Petrol,29.51,28.54,1
+Honda Civic,2021,58648,1800,Rawalpindi,Automatic,Petrol,58.37,60.52,0
+Toyota Corolla Altis,2025,18130,1600,Karachi,Automatic,Hybrid,59.43,67.55,0
+Honda Civic,2020,103373,1800,Islamabad,Automatic,Petrol,57.67,56.68,1
+Honda City,2013,188557,1300,Faisalabad,Automatic,Petrol,19.9,19.89,1
+Toyota Corolla GLi,2022,64916,1300,Karachi,Automatic,Petrol,42.36,42.37,1
+Toyota Corolla Altis,2018,96794,1600,Rawalpindi,Automatic,Petrol,43.99,38.88,1
+Suzuki Alto,2020,62694,660,Faisalabad,Manual,Petrol,18.58,20.55,0
+Honda Civic,2021,50528,1800,Islamabad,Automatic,Petrol,60.03,55.82,1
+Suzuki Cultus,2017,116558,1000,Faisalabad,Manual,Petrol,15.27,16.9,0
+Toyota Corolla GLi,2015,101282,1300,Faisalabad,Manual,Petrol,25.65,28.65,0
+Toyota Corolla Altis,2020,108868,1600,Lahore,Automatic,Hybrid,47.91,46.43,1
+Kia Sportage,2019,92753,2000,Rawalpindi,Automatic,Hybrid,74.68,81.78,0
+Toyota Fortuner,2015,141104,2700,Faisalabad,Automatic,Petrol,108.33,100.3,1
+Suzuki Cultus,2019,94085,1000,Lahore,Automatic,Petrol,24.36,25.73,0
+Suzuki Alto,2015,122620,660,Islamabad,Automatic,Petrol,13.44,12.97,1
+Toyota Corolla Altis,2020,66310,1600,Karachi,Automatic,Petrol,48.58,49.92,0
+Suzuki Wagon R,2023,31747,1000,Islamabad,Manual,Petrol,30.74,28.92,1
+Toyota Fortuner,2012,185487,2700,Islamabad,Automatic,Petrol,101.07,108.89,0
+Suzuki Alto,2014,168560,660,Lahore,Manual,Petrol,8.5,8.43,1
+Honda City,2024,36587,1300,Rawalpindi,Automatic,Petrol,46.53,50.61,0
+Kia Sportage,2023,49975,2000,Faisalabad,Automatic,Petrol,77.46,75.58,1
+Suzuki Cultus,2018,112847,1000,Faisalabad,Manual,Petrol,18.85,18.37,1
+Suzuki Alto,2016,138470,660,Islamabad,Manual,Petrol,9.71,9.78,1
+Toyota Corolla GLi,2022,50741,1300,Faisalabad,Manual,Petrol,41.28,45.2,0
+Kia Sportage,2024,34559,2000,Rawalpindi,Automatic,Petrol,77.87,68.66,1
+Honda City,2022,49879,1300,Faisalabad,Manual,Petrol,39.6,41.1,0
+Kia Sportage,2014,129214,2000,Lahore,Automatic,Petrol,60.6,59.99,1
+Suzuki Cultus,2025,20026,1000,Faisalabad,Manual,Petrol,38.44,42.77,0
+Suzuki Wagon R,2020,72288,1000,Islamabad,Manual,Petrol,25.74,29.0,0
+Suzuki Alto,2021,56006,660,Rawalpindi,Automatic,Petrol,23.41,22.16,1
+Suzuki Wagon R,2020,92790,1000,Faisalabad,Automatic,Petrol,25.52,27.78,0
+Toyota Fortuner,2015,161794,2700,Lahore,Automatic,Petrol,106.26,104.62,1
+Kia Sportage,2020,77972,2000,Rawalpindi,Automatic,Petrol,72.17,77.29,0
+Toyota Corolla Altis,2015,180586,1600,Karachi,Automatic,Hybrid,36.47,32.28,1
+Toyota Fortuner,2019,111757,2700,Lahore,Automatic,Petrol,114.01,128.39,0
+Toyota Fortuner,2015,151280,2700,Faisalabad,Automatic,Hybrid,109.53,105.36,1
+Suzuki Cultus,2016,166159,1000,Karachi,Automatic,Petrol,15.9,16.88,0
+Honda Civic,2023,35189,1800,Islamabad,Automatic,Petrol,62.73,62.44,1
+Honda City,2015,178850,1300,Islamabad,Automatic,Petrol,24.64,26.89,0
+Kia Sportage,2020,79304,2000,Rawalpindi,Automatic,Hybrid,74.56,82.65,0
+Suzuki Alto,2014,219965,660,Islamabad,Manual,Petrol,8.5,7.73,1
+Kia Sportage,2013,161820,2000,Karachi,Automatic,Petrol,54.96,62.11,0
+Honda Civic,2022,71954,1800,Lahore,Automatic,Hybrid,63.51,67.37,0
+Suzuki Cultus,2025,17802,1000,Islamabad,Automatic,Petrol,39.09,34.45,1
+Suzuki Cultus,2021,54452,1000,Islamabad,Automatic,Petrol,30.32,33.09,0
+Honda Civic,2020,110990,1800,Rawalpindi,Automatic,Petrol,55.05,57.93,0
+Kia Sportage,2018,126411,2000,Rawalpindi,Automatic,Petrol,66.72,70.17,0
+Toyota Corolla GLi,2016,137382,1300,Lahore,Manual,Petrol,28.57,31.26,0
+Suzuki Cultus,2015,201254,1000,Rawalpindi,Automatic,Petrol,15.52,15.18,1
+Suzuki Alto,2023,53554,660,Karachi,Automatic,Petrol,28.89,32.34,0
+Honda City,2022,68396,1300,Islamabad,Automatic,Petrol,41.94,45.69,0
+Toyota Corolla GLi,2012,163648,1300,Rawalpindi,Automatic,Petrol,21.34,20.76,1
+Suzuki Wagon R,2013,175153,1000,Faisalabad,Manual,Petrol,8.5,9.0,0
+Kia Sportage,2025,16380,2000,Faisalabad,Automatic,Hybrid,86.4,80.6,1
+Suzuki Wagon R,2021,83749,1000,Karachi,Manual,Petrol,24.57,23.75,1
+Honda City,2012,258930,1300,Faisalabad,Automatic,Petrol,18.62,16.39,1
+Suzuki Cultus,2020,92673,1000,Karachi,Manual,Petrol,24.51,24.96,1
+Honda City,2017,151525,1300,Lahore,Automatic,Petrol,29.06,31.24,0
+Suzuki Alto,2012,145164,660,Islamabad,Manual,Petrol,8.5,8.02,1
+Honda Civic,2015,193231,1800,Karachi,Automatic,Petrol,43.54,40.55,1
+Kia Sportage,2012,179109,2000,Faisalabad,Automatic,Hybrid,58.58,65.43,0
+Suzuki Wagon R,2018,124163,1000,Karachi,Automatic,Petrol,20.84,18.55,1
+Honda Civic,2019,92147,1800,Karachi,Automatic,Petrol,53.42,51.99,1
+Suzuki Cultus,2019,118787,1000,Rawalpindi,Automatic,Petrol,23.47,21.09,1
+Kia Sportage,2012,250316,2000,Islamabad,Automatic,Petrol,50.66,57.95,0
+Suzuki Cultus,2020,90080,1000,Karachi,Manual,Petrol,22.04,25.31,0
+Honda City,2025,17296,1300,Islamabad,Automatic,Petrol,48.14,42.63,1
+Suzuki Wagon R,2024,26765,1000,Faisalabad,Automatic,Petrol,32.93,29.67,1
+Suzuki Cultus,2012,166800,1000,Islamabad,Manual,Petrol,8.5,7.75,1
+Toyota Corolla GLi,2021,69144,1300,Rawalpindi,Manual,Petrol,37.87,36.23,1
+Suzuki Wagon R,2025,23897,1000,Islamabad,Automatic,Petrol,36.45,37.03,1
+Honda City,2017,150217,1300,Faisalabad,Automatic,Petrol,28.36,25.63,1
+Suzuki Wagon R,2017,120892,1000,Karachi,Manual,Petrol,15.51,14.4,1
+Toyota Fortuner,2016,105297,2700,Karachi,Automatic,Petrol,110.07,126.02,0
+Honda Civic,2025,16763,1800,Karachi,Automatic,Petrol,68.51,75.57,0
+Suzuki Wagon R,2022,43129,1000,Rawalpindi,Automatic,Petrol,30.44,34.4,0
+Honda Civic,2021,79110,1800,Rawalpindi,Automatic,Petrol,56.39,54.19,1
+Kia Sportage,2020,84074,2000,Rawalpindi,Automatic,Petrol,70.31,70.78,1
+Suzuki Wagon R,2021,60364,1000,Faisalabad,Manual,Petrol,24.83,22.33,1
+Suzuki Alto,2022,41229,660,Islamabad,Manual,Petrol,22.98,22.62,1
+Kia Sportage,2019,81748,2000,Lahore,Automatic,Petrol,69.86,66.11,1
+Kia Sportage,2020,77725,2000,Karachi,Automatic,Hybrid,76.68,71.74,1
+Toyota Corolla Altis,2016,131863,1600,Karachi,Automatic,Petrol,37.72,42.53,0
+Suzuki Wagon R,2012,177386,1000,Faisalabad,Manual,Petrol,8.5,7.49,1
+Toyota Corolla GLi,2019,107888,1300,Rawalpindi,Manual,Petrol,33.01,30.98,1
+Honda Civic,2014,118560,1800,Rawalpindi,Automatic,Petrol,40.76,45.0,0
+Suzuki Cultus,2013,226100,1000,Lahore,Automatic,Petrol,11.22,10.91,1
+Suzuki Alto,2018,136754,660,Rawalpindi,Automatic,Petrol,16.41,18.61,0
+Honda Civic,2025,23729,1800,Faisalabad,Automatic,Hybrid,69.83,62.63,1
+Kia Sportage,2024,33386,2000,Rawalpindi,Automatic,Petrol,80.08,86.67,0
+Honda Civic,2012,221624,1800,Rawalpindi,Automatic,Petrol,35.84,36.14,1
+Suzuki Alto,2024,33070,660,Karachi,Automatic,Petrol,30.8,28.13,1
+Toyota Corolla GLi,2019,67953,1300,Faisalabad,Manual,Petrol,33.21,35.84,0
+Toyota Corolla GLi,2022,78282,1300,Rawalpindi,Automatic,Petrol,41.58,43.03,0
+Suzuki Wagon R,2023,50761,1000,Faisalabad,Automatic,Petrol,32.16,31.13,1
+Kia Sportage,2018,114792,2000,Rawalpindi,Automatic,Hybrid,71.78,64.87,1
+Honda Civic,2022,61635,1800,Islamabad,Automatic,Petrol,60.72,63.85,0
+Honda City,2012,193449,1300,Lahore,Manual,Petrol,19.44,20.8,0
+Kia Sportage,2024,34507,2000,Karachi,Automatic,Hybrid,82.06,73.38,1
+Suzuki Alto,2012,227660,660,Lahore,Automatic,Petrol,8.5,7.61,1
+Suzuki Wagon R,2021,85318,1000,Rawalpindi,Automatic,Petrol,27.34,29.69,0
+Suzuki Wagon R,2017,101071,1000,Lahore,Manual,Petrol,17.69,16.76,1
+Suzuki Wagon R,2019,82356,1000,Karachi,Manual,Petrol,20.29,18.32,1
+Honda City,2013,154112,1300,Rawalpindi,Automatic,Petrol,22.71,20.41,1
+Toyota Corolla GLi,2019,93846,1300,Faisalabad,Automatic,Petrol,37.03,33.0,1
+Honda City,2012,211245,1300,Karachi,Automatic,Petrol,17.77,20.3,0
+Kia Sportage,2017,133756,2000,Lahore,Automatic,Petrol,64.23,59.9,1
+Toyota Fortuner,2015,145637,2700,Islamabad,Automatic,Hybrid,112.56,111.28,1
+Kia Sportage,2025,19363,2000,Lahore,Automatic,Hybrid,86.6,77.14,1
+Suzuki Cultus,2014,175879,1000,Faisalabad,Automatic,Petrol,11.25,11.01,1
+Honda Civic,2015,198526,1800,Karachi,Automatic,Petrol,39.96,40.75,1
+Suzuki Cultus,2013,174691,1000,Lahore,Automatic,Petrol,12.36,13.96,0
+Toyota Corolla Altis,2020,85376,1600,Faisalabad,Automatic,Petrol,46.89,44.05,1
+Kia Sportage,2022,44011,2000,Rawalpindi,Automatic,Hybrid,79.64,86.07,0
+Suzuki Wagon R,2024,39584,1000,Karachi,Automatic,Petrol,32.69,33.9,0
+Toyota Fortuner,2016,142252,2700,Lahore,Automatic,Petrol,109.97,105.97,1
+Kia Sportage,2018,136194,2000,Rawalpindi,Automatic,Hybrid,67.89,71.05,0
+Toyota Corolla Altis,2018,103123,1600,Faisalabad,Automatic,Petrol,42.72,48.95,0
+Kia Sportage,2024,28657,2000,Faisalabad,Automatic,Hybrid,84.78,81.88,1
+Toyota Corolla Altis,2012,141833,1600,Rawalpindi,Automatic,Petrol,31.26,34.51,0
+Toyota Corolla Altis,2013,229309,1600,Karachi,Automatic,Petrol,31.8,29.83,1
+Toyota Fortuner,2019,128640,2700,Karachi,Automatic,Petrol,113.51,107.11,1
+Toyota Corolla Altis,2024,30372,1600,Karachi,Automatic,Petrol,57.69,57.54,1
+Toyota Corolla Altis,2013,210310,1600,Lahore,Automatic,Petrol,30.35,32.9,0
+Toyota Corolla GLi,2024,34471,1300,Karachi,Manual,Petrol,45.1,42.49,1
+Suzuki Wagon R,2021,65531,1000,Karachi,Manual,Petrol,24.86,24.56,1
+Kia Sportage,2014,179441,2000,Karachi,Automatic,Petrol,55.96,59.84,0
+Toyota Fortuner,2015,154526,2700,Islamabad,Automatic,Petrol,109.65,121.86,0
+Suzuki Alto,2023,43292,660,Islamabad,Automatic,Petrol,28.6,28.84,1
+Suzuki Cultus,2017,143051,1000,Lahore,Automatic,Petrol,20.88,21.08,1
+Suzuki Alto,2023,44689,660,Rawalpindi,Manual,Petrol,25.06,23.12,1
+Toyota Corolla GLi,2018,143136,1300,Faisalabad,Manual,Petrol,30.49,30.97,1
+Toyota Corolla Altis,2024,38950,1600,Karachi,Automatic,Petrol,58.13,66.43,0
+Honda Civic,2020,64552,1800,Islamabad,Automatic,Hybrid,60.78,59.12,1
+Toyota Fortuner,2024,26481,2700,Karachi,Automatic,Hybrid,131.71,125.93,1
+Toyota Corolla Altis,2025,11522,1600,Faisalabad,Automatic,Petrol,58.09,54.08,1
+Toyota Corolla GLi,2024,43182,1300,Islamabad,Automatic,Petrol,46.43,48.5,0
+Suzuki Alto,2015,153459,660,Lahore,Manual,Petrol,8.5,9.28,0
+Toyota Corolla Altis,2023,56469,1600,Rawalpindi,Automatic,Petrol,53.15,53.55,1
+Honda City,2020,71473,1300,Lahore,Manual,Petrol,36.51,37.92,0
+Toyota Corolla Altis,2014,122249,1600,Faisalabad,Automatic,Petrol,34.32,33.01,1
+Honda Civic,2018,109853,1800,Faisalabad,Automatic,Petrol,50.35,55.1,0
+Suzuki Wagon R,2014,219493,1000,Karachi,Automatic,Petrol,9.65,10.29,0
+Suzuki Cultus,2012,159440,1000,Faisalabad,Automatic,Petrol,9.6,9.84,0
+Suzuki Alto,2018,105665,660,Lahore,Manual,Petrol,15.01,13.63,1
+Toyota Corolla Altis,2013,129317,1600,Rawalpindi,Automatic,Petrol,32.8,36.41,0
+Suzuki Cultus,2018,104091,1000,Rawalpindi,Manual,Petrol,20.26,22.17,0
+Honda City,2022,50413,1300,Rawalpindi,Manual,Petrol,41.25,38.39,1
+Suzuki Alto,2021,59588,660,Rawalpindi,Automatic,Petrol,24.41,25.25,0
+Suzuki Wagon R,2022,43008,1000,Karachi,Automatic,Petrol,30.13,30.18,1
+Suzuki Wagon R,2018,107645,1000,Lahore,Manual,Petrol,18.25,19.01,0
+Suzuki Wagon R,2016,143565,1000,Rawalpindi,Automatic,Petrol,16.33,16.33,1
+Suzuki Wagon R,2022,48139,1000,Rawalpindi,Manual,Petrol,25.63,24.74,1
+Toyota Corolla Altis,2023,39713,1600,Rawalpindi,Automatic,Petrol,52.64,57.4,0
+Suzuki Alto,2015,141607,660,Islamabad,Automatic,Petrol,10.85,9.57,1
+Suzuki Wagon R,2017,165155,1000,Karachi,Automatic,Petrol,14.05,14.97,0
+Honda City,2013,172916,1300,Islamabad,Automatic,Petrol,21.34,19.18,1
+Suzuki Alto,2018,94495,660,Lahore,Automatic,Petrol,18.41,17.26,1
+Toyota Corolla Altis,2021,49889,1600,Rawalpindi,Automatic,Hybrid,52.43,50.43,1
+Honda City,2014,144576,1300,Lahore,Automatic,Petrol,22.51,20.36,1
+Honda City,2012,155400,1300,Islamabad,Manual,Petrol,16.5,17.61,0
+Honda City,2022,74636,1300,Rawalpindi,Automatic,Petrol,39.99,45.81,0
+Toyota Corolla Altis,2015,185363,1600,Lahore,Automatic,Petrol,36.78,36.91,1
+Toyota Fortuner,2019,91805,2700,Faisalabad,Automatic,Petrol,119.09,113.18,1
+Honda Civic,2016,146182,1800,Rawalpindi,Automatic,Petrol,43.42,40.34,1
+Toyota Corolla GLi,2020,64385,1300,Lahore,Manual,Petrol,37.05,41.28,0
+Honda Civic,2022,60548,1800,Karachi,Automatic,Hybrid,62.42,55.58,1
+Kia Sportage,2016,165237,2000,Karachi,Automatic,Petrol,63.54,56.5,1
+Honda City,2017,96242,1300,Islamabad,Manual,Petrol,28.38,28.28,1
+Suzuki Wagon R,2018,85582,1000,Islamabad,Automatic,Petrol,21.22,23.7,0
+Toyota Fortuner,2022,72573,2700,Faisalabad,Automatic,Hybrid,124.51,130.46,0
+Honda Civic,2021,89731,1800,Faisalabad,Automatic,Hybrid,62.04,64.82,0
+Suzuki Cultus,2020,110078,1000,Karachi,Manual,Petrol,22.1,24.16,0
+Toyota Corolla GLi,2022,43209,1300,Islamabad,Manual,Petrol,38.59,42.67,0
+Honda City,2025,14236,1300,Karachi,Manual,Petrol,45.05,47.55,0
+Honda Civic,2012,249542,1800,Rawalpindi,Automatic,Petrol,35.38,34.6,1
+Suzuki Wagon R,2025,19320,1000,Karachi,Manual,Petrol,33.78,36.88,0
+Suzuki Wagon R,2023,38792,1000,Lahore,Manual,Petrol,31.81,32.1,1
+Toyota Corolla Altis,2024,33893,1600,Rawalpindi,Automatic,Petrol,57.66,52.34,1
+Toyota Corolla Altis,2014,207885,1600,Faisalabad,Automatic,Petrol,30.57,30.69,1
+Toyota Corolla Altis,2013,200228,1600,Karachi,Automatic,Petrol,31.9,35.63,0
+Kia Sportage,2012,205048,2000,Faisalabad,Automatic,Petrol,52.2,54.83,0
+Toyota Corolla Altis,2019,74297,1600,Karachi,Automatic,Petrol,44.65,48.41,0
+Honda City,2015,127374,1300,Lahore,Automatic,Petrol,27.56,25.18,1
+Honda City,2023,35424,1300,Lahore,Manual,Petrol,43.87,41.85,1
+Suzuki Cultus,2012,206557,1000,Faisalabad,Manual,Petrol,8.5,9.53,0
+Toyota Corolla GLi,2020,65694,1300,Karachi,Manual,Petrol,37.05,33.38,1
+Toyota Corolla GLi,2020,60771,1300,Faisalabad,Automatic,Petrol,40.6,42.51,0
+Suzuki Wagon R,2021,81317,1000,Karachi,Automatic,Petrol,27.01,30.7,0
+Toyota Corolla GLi,2012,136321,1300,Lahore,Manual,Petrol,22.7,20.18,1
+Toyota Fortuner,2014,191254,2700,Rawalpindi,Automatic,Petrol,103.2,116.48,0
+Kia Sportage,2023,36064,2000,Islamabad,Automatic,Petrol,79.02,74.51,1
+Toyota Fortuner,2013,195475,2700,Karachi,Automatic,Petrol,99.05,113.48,0
+Suzuki Wagon R,2013,156280,1000,Lahore,Automatic,Petrol,9.4,8.77,1
+Suzuki Wagon R,2020,89805,1000,Rawalpindi,Automatic,Petrol,23.78,24.27,0
+Kia Sportage,2014,143886,2000,Lahore,Automatic,Petrol,59.77,60.91,1
+Suzuki Cultus,2012,144912,1000,Islamabad,Manual,Petrol,8.5,8.99,0
+Honda City,2013,199654,1300,Rawalpindi,Manual,Petrol,19.3,17.08,1
+Honda City,2021,74003,1300,Rawalpindi,Manual,Petrol,36.54,35.53,1
+Suzuki Wagon R,2015,107903,1000,Lahore,Manual,Petrol,12.32,11.59,1
+Suzuki Cultus,2015,134623,1000,Karachi,Automatic,Petrol,15.65,14.69,1
+Suzuki Cultus,2016,160720,1000,Karachi,Manual,Petrol,11.25,10.43,1
+Toyota Fortuner,2012,163052,2700,Karachi,Automatic,Petrol,101.27,108.83,0
+Honda City,2019,117787,1300,Rawalpindi,Automatic,Petrol,35.04,35.17,1
+Suzuki Alto,2023,52323,660,Islamabad,Manual,Petrol,25.77,23.0,1
+Suzuki Wagon R,2021,64846,1000,Lahore,Manual,Petrol,26.16,24.51,1
+Toyota Corolla GLi,2018,121800,1300,Faisalabad,Automatic,Petrol,34.98,32.06,1
+Toyota Fortuner,2021,58041,2700,Karachi,Automatic,Petrol,120.89,133.02,0
+Toyota Fortuner,2024,26632,2700,Karachi,Automatic,Hybrid,129.96,120.21,1
+Suzuki Cultus,2018,78381,1000,Lahore,Automatic,Petrol,26.74,24.4,1
+Suzuki Wagon R,2013,162038,1000,Karachi,Automatic,Petrol,10.03,9.8,1
+Suzuki Wagon R,2016,137793,1000,Islamabad,Manual,Petrol,14.42,12.82,1
+Toyota Fortuner,2025,23047,2700,Islamabad,Automatic,Petrol,128.92,145.13,0
+Suzuki Wagon R,2016,148356,1000,Rawalpindi,Automatic,Petrol,16.71,15.96,1
+Suzuki Wagon R,2022,68484,1000,Karachi,Manual,Petrol,27.93,27.17,1
+Kia Sportage,2014,118089,2000,Karachi,Automatic,Petrol,60.66,61.98,0
+Suzuki Wagon R,2021,87641,1000,Lahore,Manual,Petrol,27.13,25.58,1
+Honda Civic,2018,119986,1800,Faisalabad,Automatic,Petrol,49.81,44.76,1
+Suzuki Alto,2021,75915,660,Faisalabad,Automatic,Petrol,22.53,22.79,1
+Suzuki Wagon R,2016,150627,1000,Faisalabad,Manual,Petrol,15.47,15.73,1
+Suzuki Alto,2012,199689,660,Karachi,Automatic,Petrol,8.5,7.67,1
+Honda City,2025,17887,1300,Karachi,Manual,Petrol,47.73,54.05,0
+Honda City,2014,127523,1300,Karachi,Manual,Petrol,21.24,23.15,0
+Toyota Fortuner,2015,148643,2700,Islamabad,Automatic,Hybrid,114.23,104.38,1
+Suzuki Cultus,2021,99200,1000,Lahore,Manual,Petrol,27.3,25.83,1
+Toyota Corolla GLi,2016,182230,1300,Faisalabad,Automatic,Petrol,26.26,23.82,1
+Toyota Fortuner,2013,124056,2700,Rawalpindi,Automatic,Hybrid,108.69,114.29,0
+Toyota Fortuner,2022,55971,2700,Islamabad,Automatic,Petrol,124.01,109.37,1
+Honda City,2014,157658,1300,Lahore,Automatic,Petrol,24.73,23.83,1
+Toyota Fortuner,2017,145776,2700,Islamabad,Automatic,Hybrid,114.83,113.65,1
+Toyota Corolla GLi,2023,54919,1300,Islamabad,Automatic,Petrol,44.0,48.39,0
+Suzuki Wagon R,2019,100409,1000,Faisalabad,Manual,Petrol,19.52,22.14,0
+Toyota Corolla Altis,2014,175340,1600,Lahore,Automatic,Petrol,34.24,35.09,0
+Honda Civic,2020,64564,1800,Islamabad,Automatic,Hybrid,60.58,64.2,0
+Toyota Corolla Altis,2021,47537,1600,Faisalabad,Automatic,Petrol,49.29,52.48,0
+Suzuki Wagon R,2020,96771,1000,Lahore,Manual,Petrol,23.01,25.34,0
+Suzuki Alto,2014,209600,660,Lahore,Manual,Petrol,8.5,7.65,1
+Honda City,2018,98060,1300,Islamabad,Automatic,Petrol,34.54,39.52,0
+Toyota Corolla Altis,2019,116649,1600,Karachi,Automatic,Petrol,43.51,41.78,1
+Honda Civic,2020,61085,1800,Rawalpindi,Automatic,Petrol,56.89,61.12,0
+Suzuki Wagon R,2024,43429,1000,Karachi,Manual,Petrol,32.07,30.26,1
+Toyota Fortuner,2021,90739,2700,Karachi,Automatic,Hybrid,122.21,127.13,0
+Honda Civic,2014,132032,1800,Faisalabad,Automatic,Petrol,44.31,50.19,0
+Toyota Fortuner,2022,75910,2700,Rawalpindi,Automatic,Petrol,122.08,133.7,0
+Kia Sportage,2024,40442,2000,Karachi,Automatic,Petrol,80.04,90.27,0
+Honda City,2014,174889,1300,Lahore,Automatic,Petrol,24.28,27.78,0
+Kia Sportage,2016,106082,2000,Karachi,Automatic,Petrol,61.47,65.54,0
+Suzuki Cultus,2021,61916,1000,Lahore,Manual,Petrol,27.72,31.62,0
+Toyota Corolla GLi,2012,154293,1300,Islamabad,Automatic,Petrol,21.7,22.99,0
+Honda City,2014,169576,1300,Lahore,Manual,Petrol,21.88,20.47,1
+Suzuki Wagon R,2024,37598,1000,Karachi,Manual,Petrol,32.24,29.47,1
+Suzuki Alto,2025,17950,660,Faisalabad,Manual,Petrol,29.64,33.9,0
+Toyota Fortuner,2022,78767,2700,Karachi,Automatic,Hybrid,122.29,108.87,1
+Honda City,2021,74784,1300,Faisalabad,Automatic,Petrol,38.77,34.16,1
+Suzuki Alto,2018,116246,660,Rawalpindi,Manual,Petrol,12.93,14.02,0
+Suzuki Wagon R,2022,42990,1000,Rawalpindi,Manual,Petrol,25.96,27.32,0
+Honda City,2013,131163,1300,Karachi,Manual,Petrol,17.8,16.18,1
+Toyota Corolla Altis,2013,138230,1600,Karachi,Automatic,Petrol,32.03,36.37,0
+Suzuki Cultus,2016,163325,1000,Rawalpindi,Manual,Petrol,13.87,15.34,0
+Toyota Corolla GLi,2023,29601,1300,Faisalabad,Manual,Petrol,43.46,41.23,1
+Kia Sportage,2020,71592,2000,Faisalabad,Automatic,Petrol,71.14,67.97,1
+Suzuki Alto,2022,44284,660,Islamabad,Automatic,Petrol,24.71,22.88,1
+Suzuki Wagon R,2013,205569,1000,Lahore,Automatic,Petrol,8.5,7.79,1
+Suzuki Wagon R,2019,109251,1000,Islamabad,Automatic,Petrol,24.44,22.54,1
+Suzuki Alto,2013,221968,660,Islamabad,Automatic,Petrol,8.5,8.08,1
+Toyota Corolla GLi,2024,39472,1300,Karachi,Automatic,Petrol,48.08,42.98,1
+Honda City,2024,39532,1300,Islamabad,Automatic,Petrol,47.52,43.79,1
+Honda Civic,2021,55891,1800,Rawalpindi,Automatic,Hybrid,62.67,61.57,1
+Toyota Corolla Altis,2013,235449,1600,Karachi,Automatic,Petrol,24.81,21.86,1
+Toyota Corolla GLi,2014,186649,1300,Islamabad,Manual,Petrol,24.17,27.1,0
+Honda Civic,2025,16487,1800,Karachi,Automatic,Petrol,65.09,60.57,1
+Toyota Fortuner,2015,112161,2700,Islamabad,Automatic,Petrol,108.61,107.32,1
+Suzuki Cultus,2014,176126,1000,Islamabad,Manual,Petrol,13.76,12.82,1
+Suzuki Wagon R,2022,73354,1000,Islamabad,Manual,Petrol,24.24,23.31,1
+Suzuki Wagon R,2020,91102,1000,Karachi,Automatic,Petrol,26.59,29.5,0
+Kia Sportage,2024,35527,2000,Islamabad,Automatic,Petrol,82.77,82.77,1
+Toyota Corolla Altis,2012,189223,1600,Lahore,Automatic,Petrol,30.5,29.47,1
+Toyota Corolla GLi,2013,225965,1300,Karachi,Automatic,Petrol,20.44,18.08,1
+Kia Sportage,2018,112595,2000,Faisalabad,Automatic,Petrol,67.09,73.69,0
+Suzuki Alto,2012,195411,660,Faisalabad,Manual,Petrol,8.5,8.27,1
+Suzuki Alto,2024,30836,660,Faisalabad,Manual,Petrol,27.82,28.31,1
+Suzuki Alto,2015,136550,660,Lahore,Manual,Petrol,8.5,8.42,1
+Toyota Fortuner,2012,133202,2700,Rawalpindi,Automatic,Petrol,103.01,95.33,1
+Kia Sportage,2017,128306,2000,Rawalpindi,Automatic,Petrol,63.19,66.62,0
+Honda City,2022,69725,1300,Faisalabad,Manual,Petrol,37.48,43.1,0
+Honda Civic,2023,33387,1800,Karachi,Automatic,Petrol,63.43,63.48,1
+Toyota Fortuner,2020,110154,2700,Rawalpindi,Automatic,Hybrid,121.35,127.41,0
+Suzuki Wagon R,2023,51299,1000,Lahore,Automatic,Petrol,33.58,37.85,0
+Toyota Corolla Altis,2020,73308,1600,Islamabad,Automatic,Petrol,49.07,55.74,0
+Honda City,2016,110000,1300,Lahore,Manual,Petrol,29.32,27.75,1
+Honda Civic,2018,121902,1800,Faisalabad,Automatic,Petrol,49.91,52.66,0
+Toyota Corolla GLi,2022,62199,1300,Karachi,Automatic,Petrol,43.97,41.99,1
+Kia Sportage,2018,146697,2000,Lahore,Automatic,Petrol,66.62,75.9,0
+Suzuki Cultus,2019,88992,1000,Faisalabad,Manual,Petrol,24.3,27.56,0
+Honda Civic,2012,146836,1800,Rawalpindi,Automatic,Hybrid,43.55,41.49,1
+Toyota Corolla GLi,2014,153508,1300,Lahore,Automatic,Petrol,26.51,28.55,0
+Kia Sportage,2020,72290,2000,Islamabad,Automatic,Petrol,71.4,74.74,0
+Toyota Corolla GLi,2016,128465,1300,Islamabad,Manual,Petrol,27.68,28.32,0
+Honda City,2019,112276,1300,Faisalabad,Automatic,Petrol,32.32,33.71,0
+Suzuki Wagon R,2018,82878,1000,Lahore,Manual,Petrol,19.23,19.03,1
+Honda City,2015,135448,1300,Rawalpindi,Automatic,Petrol,25.44,28.8,0
+Toyota Corolla GLi,2018,97275,1300,Islamabad,Manual,Petrol,32.48,34.84,0
+Suzuki Wagon R,2015,155843,1000,Islamabad,Manual,Petrol,14.75,13.02,1
+Honda City,2019,83654,1300,Islamabad,Manual,Petrol,33.27,30.75,1
+Suzuki Alto,2023,30653,660,Lahore,Manual,Petrol,26.42,24.83,1
+Suzuki Alto,2024,24893,660,Karachi,Automatic,Petrol,30.35,26.79,1
+Suzuki Cultus,2015,178863,1000,Faisalabad,Manual,Petrol,13.08,12.24,1
+Suzuki Alto,2023,36691,660,Faisalabad,Manual,Petrol,25.45,27.39,0
+Toyota Fortuner,2022,63567,2700,Karachi,Automatic,Hybrid,127.23,137.03,0
+Suzuki Cultus,2018,106550,1000,Faisalabad,Automatic,Petrol,23.1,21.78,1
+Kia Sportage,2017,83350,2000,Islamabad,Automatic,Petrol,66.46,69.38,0
+Honda City,2012,204369,1300,Lahore,Manual,Petrol,18.04,19.27,0
+Suzuki Alto,2014,135084,660,Islamabad,Manual,Petrol,8.5,8.16,1
+Suzuki Cultus,2013,130019,1000,Islamabad,Manual,Petrol,8.86,7.92,1
+Toyota Corolla GLi,2016,177126,1300,Faisalabad,Manual,Petrol,27.21,25.34,1
+Honda City,2015,115638,1300,Lahore,Automatic,Petrol,26.75,27.6,0
+Toyota Corolla GLi,2012,145311,1300,Lahore,Manual,Petrol,19.72,22.28,0
+Suzuki Cultus,2020,97987,1000,Rawalpindi,Automatic,Petrol,25.98,27.56,0
+Suzuki Alto,2022,71664,660,Islamabad,Manual,Petrol,21.28,20.93,1
+Suzuki Alto,2025,18310,660,Rawalpindi,Automatic,Petrol,31.94,34.74,0
+Suzuki Alto,2019,97665,660,Rawalpindi,Automatic,Petrol,19.01,17.33,1
+Honda City,2015,195654,1300,Islamabad,Automatic,Petrol,26.72,27.88,0
+Toyota Corolla Altis,2017,145123,1600,Lahore,Automatic,Petrol,40.46,43.53,0
+Honda City,2024,33997,1300,Rawalpindi,Automatic,Petrol,43.31,40.12,1
+Honda City,2022,52500,1300,Islamabad,Automatic,Petrol,43.14,44.07,0
+Kia Sportage,2019,98160,2000,Faisalabad,Automatic,Petrol,67.82,67.92,1
+Honda City,2014,175092,1300,Islamabad,Manual,Petrol,22.55,21.0,1
+Toyota Fortuner,2013,173426,2700,Karachi,Automatic,Petrol,101.29,100.31,1
+Suzuki Wagon R,2019,108723,1000,Karachi,Manual,Petrol,20.73,20.72,1
+Suzuki Wagon R,2016,162746,1000,Faisalabad,Automatic,Petrol,13.13,11.81,1
+Honda City,2015,116355,1300,Lahore,Automatic,Petrol,27.1,24.31,1
+Honda Civic,2024,32645,1800,Karachi,Automatic,Petrol,65.04,61.82,1
+Suzuki Alto,2012,223629,660,Faisalabad,Manual,Petrol,8.5,8.16,1
+Suzuki Cultus,2015,185216,1000,Rawalpindi,Manual,Petrol,12.98,12.42,1
+Suzuki Cultus,2012,178573,1000,Karachi,Automatic,Petrol,10.76,11.79,0
+Toyota Corolla GLi,2016,114923,1300,Faisalabad,Automatic,Petrol,29.53,29.96,1
+Honda City,2013,214676,1300,Lahore,Automatic,Petrol,20.63,19.44,1
+Toyota Corolla Altis,2012,239227,1600,Islamabad,Automatic,Hybrid,31.11,27.67,1
+Honda City,2025,18727,1300,Lahore,Automatic,Petrol,49.03,46.11,1
+Toyota Fortuner,2021,63173,2700,Faisalabad,Automatic,Petrol,122.33,138.82,0
+Suzuki Wagon R,2024,30135,1000,Lahore,Automatic,Petrol,35.26,39.23,0
+Suzuki Alto,2021,81357,660,Islamabad,Manual,Petrol,20.19,21.72,0
+Honda City,2020,91379,1300,Rawalpindi,Manual,Petrol,33.9,38.21,0
+Toyota Fortuner,2023,34026,2700,Islamabad,Automatic,Petrol,125.6,112.72,1
+Suzuki Wagon R,2020,85842,1000,Rawalpindi,Automatic,Petrol,23.34,22.35,1
+Toyota Corolla Altis,2023,53321,1600,Rawalpindi,Automatic,Petrol,54.46,52.15,1
+Toyota Corolla Altis,2024,30269,1600,Karachi,Automatic,Petrol,58.05,60.47,0
+Toyota Corolla GLi,2021,87548,1300,Lahore,Automatic,Petrol,38.08,37.73,1
+Honda City,2015,148423,1300,Lahore,Automatic,Petrol,26.65,24.16,1
+Suzuki Alto,2013,128402,660,Rawalpindi,Automatic,Petrol,8.5,8.32,1
+Suzuki Alto,2020,84479,660,Karachi,Manual,Petrol,19.91,20.26,1
+Suzuki Alto,2015,153900,660,Lahore,Manual,Petrol,8.7,9.32,0
+Honda Civic,2023,50282,1800,Karachi,Automatic,Hybrid,66.47,62.03,1
+Suzuki Alto,2016,120470,660,Faisalabad,Manual,Petrol,9.51,9.68,1
+Kia Sportage,2021,89870,2000,Islamabad,Automatic,Petrol,72.26,82.48,0
+Toyota Corolla Altis,2013,140422,1600,Karachi,Automatic,Petrol,33.04,37.19,0
+Suzuki Cultus,2021,67555,1000,Faisalabad,Automatic,Petrol,30.85,29.44,1
+Kia Sportage,2022,64483,2000,Lahore,Automatic,Hybrid,78.47,70.7,1
+Toyota Fortuner,2015,136701,2700,Lahore,Automatic,Petrol,108.76,110.48,1
+Toyota Corolla Altis,2017,113538,1600,Lahore,Automatic,Petrol,41.64,38.67,1
+Honda City,2019,114927,1300,Lahore,Manual,Petrol,31.82,32.0,1
+Honda City,2023,40182,1300,Islamabad,Automatic,Petrol,43.64,46.17,0
+Toyota Fortuner,2014,161814,2700,Karachi,Automatic,Petrol,104.8,105.85,1
+Suzuki Cultus,2019,74794,1000,Islamabad,Manual,Petrol,25.67,27.89,0
+Honda City,2012,167307,1300,Islamabad,Manual,Petrol,15.02,17.18,0
+Toyota Corolla GLi,2014,183843,1300,Rawalpindi,Automatic,Petrol,23.23,24.66,0
+Kia Sportage,2017,118354,2000,Islamabad,Automatic,Petrol,67.76,60.35,1
+Toyota Fortuner,2015,164342,2700,Karachi,Automatic,Petrol,107.72,97.51,1
+Suzuki Cultus,2019,126848,1000,Faisalabad,Automatic,Petrol,21.5,23.32,0
+Toyota Fortuner,2012,200235,2700,Rawalpindi,Automatic,Petrol,101.08,96.88,1
+Kia Sportage,2025,14697,2000,Karachi,Automatic,Petrol,83.78,88.23,0
+Toyota Corolla Altis,2012,222677,1600,Lahore,Automatic,Petrol,28.61,28.26,1
+Suzuki Wagon R,2023,36115,1000,Lahore,Manual,Petrol,30.08,28.09,1
+Honda City,2025,14659,1300,Islamabad,Manual,Petrol,49.39,53.45,0
+Toyota Fortuner,2015,185206,2700,Rawalpindi,Automatic,Hybrid,107.99,108.81,1
+Toyota Corolla Altis,2018,77443,1600,Faisalabad,Automatic,Hybrid,46.42,43.87,1
+Honda City,2014,126533,1300,Islamabad,Automatic,Petrol,27.11,24.14,1
+Suzuki Alto,2016,164375,660,Islamabad,Manual,Petrol,8.5,7.48,1
+Toyota Corolla GLi,2016,119808,1300,Lahore,Manual,Petrol,29.87,26.46,1
+Toyota Fortuner,2024,26351,2700,Rawalpindi,Automatic,Petrol,128.33,138.57,0
+Suzuki Wagon R,2014,200406,1000,Faisalabad,Manual,Petrol,8.5,9.01,0
+Toyota Corolla GLi,2015,169484,1300,Islamabad,Automatic,Petrol,26.54,29.93,0
+Toyota Corolla Altis,2015,132248,1600,Islamabad,Automatic,Petrol,39.01,34.54,1
+Suzuki Alto,2012,197180,660,Islamabad,Manual,Petrol,8.5,8.59,1
+Honda City,2025,19557,1300,Karachi,Automatic,Petrol,45.87,46.06,1
+Kia Sportage,2018,98628,2000,Karachi,Automatic,Petrol,68.53,67.06,1
+Honda Civic,2015,196695,1800,Karachi,Automatic,Hybrid,46.45,40.99,1
+Toyota Corolla GLi,2024,29118,1300,Islamabad,Automatic,Petrol,49.31,51.25,0
+Honda City,2021,52863,1300,Lahore,Automatic,Petrol,40.49,36.1,1
+Toyota Corolla Altis,2025,25143,1600,Lahore,Automatic,Hybrid,64.93,62.78,1
+Honda Civic,2021,58010,1800,Karachi,Automatic,Petrol,58.46,62.87,0
+Toyota Corolla Altis,2018,84961,1600,Faisalabad,Automatic,Petrol,43.56,49.01,0
+Toyota Corolla GLi,2020,63866,1300,Faisalabad,Manual,Petrol,38.17,39.61,0
+Suzuki Alto,2017,112270,660,Karachi,Manual,Petrol,12.22,13.24,0
+Suzuki Wagon R,2021,79156,1000,Karachi,Manual,Petrol,25.02,26.54,0
+Suzuki Cultus,2014,123497,1000,Karachi,Automatic,Petrol,16.12,16.9,0
+Kia Sportage,2017,123310,2000,Rawalpindi,Automatic,Petrol,63.43,69.87,0
+Suzuki Cultus,2022,54997,1000,Rawalpindi,Manual,Petrol,28.14,29.18,0
+Suzuki Wagon R,2017,115888,1000,Faisalabad,Manual,Petrol,18.6,19.5,0
+Honda City,2025,14240,1300,Faisalabad,Manual,Petrol,44.74,49.25,0
+Suzuki Cultus,2014,203613,1000,Karachi,Manual,Petrol,9.68,9.13,1
+Toyota Corolla GLi,2021,70691,1300,Karachi,Manual,Petrol,36.15,33.23,1
+Honda City,2021,89739,1300,Lahore,Automatic,Petrol,37.98,41.76,0
+Honda Civic,2015,120962,1800,Karachi,Automatic,Hybrid,48.89,51.42,0
